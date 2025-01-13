@@ -59,7 +59,7 @@ Below is the detailed analysis and description of each field in the `stats-suras
 
 ---
 
-### First 10 Rows Example (2025-01-14)
+### First 10 Rows Example
 |   ID |   SURA |   USER ID | ACCESS DATE   |
 |-----:|-------:|----------:|:--------------|
 |    1 |      3 |         3 | 2021-12-07    |

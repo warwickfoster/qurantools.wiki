@@ -35,7 +35,7 @@ Below is the detailed analysis and description of each field in the `formula-id-
 
 ---
 
-### First 10 Rows Example (2025-01-14)
+### First 10 Rows Example
 | GLOBAL WORD NUMBER | FCODES                            |
 |---|---|
 | 1 | FC:1,FC:8614,FC:8435,FC:6352                       |

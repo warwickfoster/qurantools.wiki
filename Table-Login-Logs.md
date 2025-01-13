@@ -60,7 +60,7 @@ Below is the detailed analysis and description of each field in the `login-logs`
 
 ---
 
-### First 10 Rows Example (2025-01-14)
+### First 10 Rows Example
 |   Record ID |   User ID |   Institution ID | Email Address      | Login Date   | Login Time   | Login IP   | DATE AND TIME       |
 |------------:|----------:|-----------------:|:-------------------|:-------------|:-------------|:-----------|:--------------------|
 |         972 |      1525 |              nan | <EMAIL TEXT> | 2025-01-01   | 07:41:33     | 127.0.0.1  | 2025-01-01 18:41:33 |

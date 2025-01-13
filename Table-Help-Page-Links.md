@@ -42,7 +42,7 @@ Below is the detailed analysis and description of each field in the `help-page-l
 
 ---
 
-### First 10 Rows Example (2025-01-14)
+### First 10 Rows Example
 | QT PAGE TITLE                                                | ARTICLE URL                                                 |
 |:-------------------------------------------------------------|:------------------------------------------------------------|
 | Analyse Root Position in Verse                               | /help/analyse-root-position.php                             |

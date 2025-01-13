@@ -43,7 +43,7 @@ Below is the detailed analysis and description of each field in the `exact-arabi
 ---
 
 ---
-### First 10 Rows Example (2025-01-14)
+### First 10 Rows Example
 |   EXACT ID | EXACT ARABIC   |
 |-----------:|---------------:|
 |        861 | ءَآللَّەُ |

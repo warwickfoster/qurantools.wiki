@@ -58,7 +58,7 @@ Below is the detailed analysis and description of each field in the `buckwalter-
 
 ---
 
-### First 10 Rows Example (2025-01-14)
+### First 10 Rows Example
 | GLYPH   | ASCII   | DESCRIPTION       | UNICODE   |
 |:--------|:--------|:------------------|:----------|
 | ?       | '       | Hamza             | 0621      |

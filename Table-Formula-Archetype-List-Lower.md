@@ -45,7 +45,7 @@ Below is the detailed analysis and description of each field in the `formula-arc
 
 ---
 
-### First 10 Rows Example (2025-01-14)
+### First 10 Rows Example
 |   FORMULA ID | FORMULA LOWER   |   LENGTH | TYPE   |
 |-------------:|:----------------|---------:|:-------|
 |            1 | smw+alh+rhm+rhm |        4 | ROOT   |

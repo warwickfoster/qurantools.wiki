@@ -59,7 +59,7 @@ Below is the detailed analysis and description of each field in the `failed-sear
 
 ---
 
-### First 10 Rows Example (2025-01-14)
+### First 10 Rows Example
 |   ID |   USER ID | TIMESTAMP           | SEARCH      |
 |-----:|----------:|:--------------------|:------------|
 |    1 |       211 | 2021-12-07 20:31:22 | test search |

@@ -49,7 +49,7 @@ Below is the detailed analysis and description of each field in the `translitera
 
 ---
 
-### First 10 Rows Example (2025-01-14)
+### First 10 Rows Example
 |   ID | RENDERED   | SUBSTITUTE   |
 |-----:|:-----------|:-------------|
 |    1 | al-lah     | Allah        |

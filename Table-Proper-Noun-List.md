@@ -67,7 +67,7 @@ Below is the detailed analysis and description of each field in the `proper-noun
 
 ---
 
-### First 10 Rows Example (2025-01-14)
+### First 10 Rows Example
 |   PROPER NOUN ID | ENGLISH     | ENGLISH-BINARY                                          | ARABIC      | ROOT   | ROOT-BINARY              |   COUNT | ENGLISH TRANSLITERATED   | GLOSS           | LOOK UP VIA   |
 |-----------------:|:------------|:--------------------------------------------------------|:------------|:-------|:-------------------------|--------:|:-------------------------|:----------------|:--------------|
 |                1 | $ayoTa`n    | $ayoTa`n\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0    | ????????    | sh?n   | $Tn\0\0\0\0\0\0\0\0\0    |      80 | shay??n                  | Shaytan (Satan) | ROOT          |

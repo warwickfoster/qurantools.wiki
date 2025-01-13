@@ -64,7 +64,7 @@ Below is the detailed analysis and description of each field in the `render-form
 
 ---
 
-### First 10 Rows Example (2025-01-14)
+### First 10 Rows Example
 | ID            |   ROOT_3 |   ROOT_4 |   ROOT_5 |   ROOTPLUS_3 |   ROOTPLUS_4 |   ROOTPLUS_5 |   LEMMA_3 |   LEMMA_4 |   LEMMA_5 |
 |:--------------|---------:|---------:|---------:|-------------:|-------------:|-------------:|----------:|----------:|----------:|
 | AVERAGE-ALL   |    39.51 |    24.96 |    14.17 |        62.34 |        49.11 |        25.14 |     58.11 |     38.05 |     25.71 |

@@ -60,7 +60,7 @@ Below is the detailed analysis and description of each field in the `usage` tabl
 
 ---
 
-### First 10 Rows Example (2025-01-14)
+### First 10 Rows Example
 |   ID | PAGE LOADED                      |   ACTUAL PAGE |   CATEGORY |   USER ID | DATE AND TIME       |
 |-----:|:---------------------------------|--------------:|-----------:|----------:|:--------------------|
 | 2265 | /home.php                        |           nan |        nan |      1525 | 2025-01-01 18:41:33 |

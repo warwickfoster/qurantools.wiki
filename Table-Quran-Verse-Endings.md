@@ -62,7 +62,7 @@ Below is the detailed analysis and description of each field in the `quran-verse
 
 ---
 
-### First 10 Rows Example (2025-01-14)
+### First 10 Rows Example
 | SURA-VERSE   |   SURA |   VERSE | FINAL 2 LETTERS   |   MATCHES NEXT VERSE ENDING | FINAL WORD   |   FINAL GLOBAL WORD NUMBER |
 |:-------------|-------:|--------:|:------------------|----------------------------:|:-------------|---------------------------:|
 | 100:1        |    100 |       1 | an                |                           1 | ?ab?an       |                      77079 |

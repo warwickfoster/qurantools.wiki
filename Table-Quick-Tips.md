@@ -65,7 +65,7 @@ Below is the detailed analysis and description of each field in the `quick-tips`
 
 ---
 
-### First 10 Rows Example (2025-01-14)
+### First 10 Rows Example
 |   ID | Quick Tip                                                                                                                                                                                                                                       | Example                                          | More Help Link                      |   Next Quick Tip ID |   Previous Quick Tip ID |
 |-----:|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------|:------------------------------------|--------------------:|------------------------:|
 |    1 | Welcome to Qur`an Tools. You can easily look up a verse by simply typing it into the search box above, for example try typing:                                                                                                                  | 2:256                                            | /help/looking-up-a-passage.php      |                   2 |                     nan |

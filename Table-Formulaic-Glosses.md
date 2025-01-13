@@ -46,7 +46,7 @@ Below is the detailed analysis and description of each field in the `formulaic-g
 
 ---
 
-### First 10 Rows Example (2025-01-14)
+### First 10 Rows Example
 |   FID | LEXEME   | GLOSS             |
 |------:|:---------|:------------------|
 |     1 | $Am      | (of) the left?    |

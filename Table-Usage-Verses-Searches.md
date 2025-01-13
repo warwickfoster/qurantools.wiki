@@ -68,7 +68,7 @@ Below is the detailed analysis and description of each field in the `usage-verse
 
 ---
 
-### First 10 Rows Example (2025-01-14)
+### First 10 Rows Example
 |   ID | VERSES OR SEARCH   |   LOOKED UP | REFERRING PAGE   |   USER ID |   Institution ID | DATE AND TIME       |
 |-----:|:-------------------|------------:|:-----------------|----------:|-----------------:|:--------------------|
 |   37 | V                  |           1 | /browse_sura.php |      1525 |              nan | 2025-01-04 11:49:47 |

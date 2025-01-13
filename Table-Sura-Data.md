@@ -74,7 +74,7 @@ Below is the detailed analysis and description of each field in the `sura-data` 
 
 ---
 
-### First 10 Rows Example (2025-01-14)
+### First 10 Rows Example
 |   Sura Number |   Verses |   Words | English Name        | Arabic Name   | Alternative Name 1   | Alternative Name 2   | Provenance   | Durie Classification   |   Parsed Flag |   Root Count Different |   Root Count Unique |   Root Count Hapax |   Hapax per 100 Words |   Manuscripts |   COUNT_NOUN |
 |--------------:|---------:|--------:|:--------------------|:--------------|:---------------------|:---------------------|:-------------|:-----------------------|--------------:|-----------------------:|--------------------:|-------------------:|----------------------:|--------------:|-------------:|
 |             1 |        7 |      29 | The Opening         | al-F?ti?ah    | Al Fatihah           | al-F?ti?ah           | Meccan       | PRE-TRANSITIONAL       |            33 |                     18 |                   0 |                  0 |              0        |             6 |           12 |

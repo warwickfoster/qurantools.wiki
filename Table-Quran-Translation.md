@@ -58,7 +58,7 @@ Below is a detailed analysis and description of each field in the `quran-transla
 
 ---
 
-### First 10 Rows Example (2025-01-14)
+### First 10 Rows Example
 | Sura   |   Verse | Translator   | Text                                                                                                                  |
 |:-------|--------:|:-------------|:----------------------------------------------------------------------------------------------------------------------|
 | 1      |       2 | Yusuf Ali    | <e5>Praise be</e> <e6>to Allah</e>, <e7>the Cherisher and Sustainer</e> <e8>of the worlds</e>;                        |

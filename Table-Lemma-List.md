@@ -48,7 +48,7 @@ Below is the detailed analysis of the `lemma-list` table, with unique descriptio
 
 ---
 
-### First 10 Rows Example (2025-01-14)
+### First 10 Rows Example
 |   LEMMA ID | ENGLISH   | ENGLISH-BINARY                                          | ARABIC   |   ARABIC ALTERNATE RENDERING | ROOT   | ROOT-BINARY           |   COUNT |   COUNT MECCAN |   COUNT MEDINAN | ENGLISH TRANSLITERATED   |   100-COUNT-ALL |   100-COUNT-MECCAN |   100-COUNT-MEDINAN | GLOSS                           |   PROPER NOUN | CORRECTED TRANSLITERATION   | ALTERNATIVE TRANSLITERATION   |   LEMMA FIX NOT NEEDED |   LEMMA FIXED BY USER |   AJ FOREIGN PAGE |
 |-----------:|:----------|:--------------------------------------------------------|:---------|-----------------------------:|:-------|:----------------------|--------:|---------------:|----------------:|:-------------------------|----------------:|-------------------:|--------------------:|:--------------------------------|--------------:|:----------------------------|:------------------------------|-----------------------:|----------------------:|------------------:|
 |          1 | $a>on     | $a>on\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0 | شَأْن |                          nan | $An    | $An\0\0\0\0\0\0\0\0\0 |       4 |              3 |               1 | shan                     |      0.00536164 |         0.00638311 |          0.00362253 | nan                             |             0 | sha'n!                      | test1,test2                   |                      1 |                     1 |               nan |
