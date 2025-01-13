@@ -1,0 +1,36 @@
+ren 00Intro.md                                     table-00Intro.md
+ren bookmarks.md                                   table-bookmarks.md
+ren buckwalter-encoding.md                         table-buckwalter-encoding.md
+ren dictionary-entries.md                          table-dictionary-entries.md
+ren exact-arabic-list.md                           table-exact-arabic-list.md
+ren exact-transliteration-list.md                  table-exact-transliteration-list.md
+ren failed-searches.md                             table-failed-searches.md
+ren formula-archetype-list-lower.md                table-formula-archetype-list-lower.md
+ren formula-id-codes-linked-global-words.md        table-formula-id-codes-linked-global-words.md
+ren formula-list.md                                table-formula-list.md
+ren formulaic-glosses.md                           table-formulaic-glosses.md
+ren help-page-links.md                             table-help-page-links.md
+ren intertextual links.md                          table-intertextual links.md
+ren intertextual sources.md                        table-intertextual sources.md
+ren lemma-list.md                                  table-lemma-list.md
+ren list.txt                                       table-list.txt
+ren login-logs.md                                  table-login-logs.md
+ren messages.md                                    table-messages.md
+ren proper-noun-list.md                            table-proper-noun-list.md
+ren quick-tips.md                                  table-quick-tips.md
+ren quran-data.md                                  table-quran-data.md
+ren quran-full-parse.md                            table-quran-full-parse.md
+ren quran-translation.md                           table-quran-translation.md
+ren quran-verse-endings.md                         table-quran-verse-endings.md
+ren render-formulaic-density-summaries.md          table-render-formulaic-density-summaries.md
+ren root-list.md                                   table-root-list.md
+ren stats-suras.md                                 table-stats-suras.md
+ren sura-data.md                                   table-sura-data.md
+ren tagged-verses.md                               table-tagged-verses.md
+ren tags.md                                        table-tags.md
+ren tooltip-text.md                                table-tooltip-text.md
+ren translation-list.md                            table-translation-list.md
+ren transliteration-exceptions.md                  table-transliteration-exceptions.md
+ren usage-verses-searches.md                       table-usage-verses-searches.md
+ren usage.md                                       table-usage.md
+ren users.md                                       table-users.md
