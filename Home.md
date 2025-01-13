@@ -1,9 +1,6 @@
 # Data Dictionary
 The following is a AI back translation of the data in the sotrage lay compiled by ChatGpt and manual efforts. It needs to be reviewed and updated for accuracy. 
 
-**Table of Contents**  
-
-
 # **Quran Data**
   - [**Table buckwalter-encoding**](Table-Buckwalter-Encoding) - The buckwalter-encoding table serves as a reference for transliterating Arabic text into Latin characters using the Buckwalter system. This standardized mapping is widely used in computational linguistic studies and text processing of Arabic.
   - [**Table dictionary-entries**](Table-Dictionary-Entries) - The dictionary-entries table acts as a lexicon for the Qur'an, cataloging definitions, transliterations, and related forms of words. It is a foundational resource for both linguistic analysis and translation work.
@@ -42,39 +39,4 @@ The following is a AI back translation of the data in the sotrage lay compiled b
   - [**Table messages**](Table-Messages) - This table records system-generated messages sent to users, including their content, expiration dates, and status 
   - [**Table tagged-verses**](Table-Tagged-Verses) - The tagged-verses table tracks associations between user-defined tags and specific Qur'anic verses. It supports custom annotations and thematic exploration of the text.
   - [**Table tags**](Table-Tags) - The tags table enables users to categorize and label verses or content, storing tag names, colors, and related metadata. This functionality facilitates personalized organization and retrieval of content.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
