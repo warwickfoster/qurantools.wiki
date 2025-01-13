@@ -5,7 +5,7 @@ The following is a AI back translation of the data in the sotrage lay compiled b
 
 
 # **Quran Data**
-  - [**Table buckwalter-encoding**](Table-Buckwalter-Encoding.md) - The buckwalter-encoding table serves as a reference for transliterating Arabic text into Latin characters using the Buckwalter system. This standardized mapping is widely used in computational linguistic studies and text processing of Arabic.
+  - [**Table buckwalter-encoding**](Table-Buckwalter-Encoding) - The buckwalter-encoding table serves as a reference for transliterating Arabic text into Latin characters using the Buckwalter system. This standardized mapping is widely used in computational linguistic studies and text processing of Arabic.
   - [**Table dictionary-entries**](Table-Dictionary-Entries.md) - The dictionary-entries table acts as a lexicon for the Qur'an, cataloging definitions, transliterations, and related forms of words. It is a foundational resource for both linguistic analysis and translation work.
   - [**Table exact-arabic-list**](Table-Exact-Arabic-List.md) - The exact-arabic-list table provides a precise list of Arabic words in their original script, extracted from the Qur'an. It is used to ensure textual accuracy and facilitate analyses requiring direct access to the Qur'an's language.
   - [**Table exact-transliteration-list**](Table-Exact-Transliteration-List.md) - The exact-transliteration-list table contains transliterated versions of Arabic words from the Qur'an, using standardized Latin scripts. This is especially useful for linguistic studies and for readers unfamiliar with the Arabic script who wish to study the Qur'an's phonetics and structure.
@@ -36,7 +36,7 @@ The following is a AI back translation of the data in the sotrage lay compiled b
   - [**Table tooltip-text**](Table-Tooltip-Text.md) - This table contains text for tooltips displayed in the system, providing concise explanations of features or data points. It enhances the user interface by offering quick and context-sensitive help.
   - [**Table usage**](Table-Usage.md) - The usage table tracks user activity, including the pages they load, timestamps, and associated metadata. It provides insights into user behavior and system utilization, aiding in feature optimization and user experience improvements.
   - [**Table users**](Table-Users.md) - The users table stores user account details, including login credentials, preferences, and activity data. It is a core component of user management, supporting authentication and personalization features.
-# **Application Specific Tables with no tables**
+# **Application Specific Tables with no table examples [Todo]**
   - [**Table bookmarks**](Table-Bookmarks.md) - This table allows users to save and manage bookmarks for specific verses or sections of the Qur'an, including timestamped metadata. It is a useful feature for revisiting and studying key passages.
   - [**Table history**](Table-History.md) - The history table records user activity history, such as recently viewed verses or pages. It provides a convenient way for users to revisit previously accessed content.
   - [**Table messages**](Table-Messages.md) - This table records system-generated messages sent to users, including their content, expiration dates, and status 
