@@ -1,4 +1,4 @@
-## **Table name is `stats-suras`**
+
 This table provides statistical data on each sura, including verse and word counts, provenance (Meccan or Medinan), and additional metrics like formulaic density and root frequencies. It is essential for analyzing the structural and linguistic complexity of the Qur'anic chapters.
 
 ### **Analysis of the `stats-suras` Table**

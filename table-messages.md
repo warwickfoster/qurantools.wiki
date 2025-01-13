@@ -1,4 +1,4 @@
-## **Table name is `messages`**
+
 This table records system-generated messages sent to users, including their content, expiration dates, and status (e.g., retired). It serves as a communication channel between the system and its users.
 
 ### Column Descriptions 

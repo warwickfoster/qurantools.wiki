@@ -1,4 +1,4 @@
-## **Table name is `formula-id-codes-linked-global-words`**
+
 This table maps formulaic phrases to their unique identifiers, linking them to globally occurring words within the Qur'an. It serves as a bridge between formulaic data and individual lexical items, aiding in understanding the compositional use of words across formulaic expressions.
 
 ### **Analysis of the `formula-id-codes-linked-global-words` Table**

@@ -1,4 +1,4 @@
-## **Table name is `lemma-list`**
+
 The `lemma-list` table contains base forms of words (lemmas) found in the Qur'an. It acts as a lexical reference for scholars analyzing word usage, morphology, and semantics in the text.
 
 ### Analysis of the `lemma-list` Table

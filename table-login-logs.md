@@ -1,4 +1,4 @@
-## **Table name is `login-logs`**
+
 The `login-logs` table records user login activity, including timestamps, IP addresses, and user information. This data is vital for security audits and tracking user access patterns.
 
 ### **Analysis of the `login-logs` Table**

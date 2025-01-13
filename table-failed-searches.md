@@ -1,4 +1,4 @@
-## **Table name is `failed-searches`**
+
 The `failed-searches` table logs unsuccessful user search queries, capturing details like the timestamp and user ID. This data helps in improving the search functionality by identifying gaps or user challenges in retrieving relevant results.
 
 ### **Analysis of the `failed-searches` Table**

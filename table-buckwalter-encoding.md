@@ -1,4 +1,4 @@
-## **Table name is `buckwalter-encoding`**
+
 The `buckwalter-encoding` table serves as a reference for transliterating Arabic text into Latin characters using the Buckwalter system. This standardized mapping is widely used in computational linguistic studies and text processing of Arabic.
 
 ### **Analysis of the `buckwalter-encoding` Table**

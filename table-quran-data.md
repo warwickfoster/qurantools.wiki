@@ -1,4 +1,4 @@
-## **Table name is `quran-data`**
+
 The `quran-data` table represents the foundational dataset for the Qur'an, including information about its verses, chapters (suras), and textual structure. It provides the original Arabic text and metadata such as verse numbering, chapter information, and divisions of the text for both analysis and display purposes. Each entry corresponds to a single verse, forming the backbone of Qur'anic data management.
 
 ### Analysis of the `quran-data` Table

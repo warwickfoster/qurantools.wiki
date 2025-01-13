@@ -1,4 +1,4 @@
-## **Table name is `formulaic-glosses`**
+
 The `formulaic-glosses` table provides glosses or meanings for recurring formulae in the Qur'an, adding semantic context to repeated phrases. It helps in understanding the significance and meaning behind formulaic elements in the Qur'an's structure.
 
 ### **Analysis of the `formulaic-glosses` Table**

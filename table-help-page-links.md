@@ -1,4 +1,4 @@
-## **Table name is `help-page-links`**
+
 This table contains metadata about help pages, including titles and URLs, allowing for easy navigation and access to user guides. It serves as a resource for assisting users in understanding system functionalities and features.
 
 ### **Analysis of the `help-page-links` Table**

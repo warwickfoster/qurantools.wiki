@@ -1,4 +1,4 @@
-## **Table name is `quran-translation`**
+
 The `quran-translation` table contains translations of the Qur'an into various languages, each entry aligning with its corresponding verse. It includes details like the translator’s name and translation metadata, making it a valuable resource for comparative studies and linguistic research.
 
 ### **Analysis of the `quran-translation` Table**

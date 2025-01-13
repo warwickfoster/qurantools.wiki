@@ -1,4 +1,4 @@
-## **Table name is `quran-full-parse`**
+
 This table provides a detailed grammatical breakdown of each verse, including word-by-word parsing and annotations of parts of speech. It is an essential resource for linguistic and syntactic analysis of the Qur'an.
 
 ### **Analysis of the `quran-full-parse` Table**

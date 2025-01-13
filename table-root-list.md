@@ -1,4 +1,4 @@
-## **Table name is `root-list`**
+
 The `root-list` table organizes words in the Qur'an by their linguistic roots, which form the basis of the Arabic language. It includes metadata such as occurrences and derivations, aiding in morphological and etymological studies.
 
 ### **Analysis of the `Root-list` Table**

@@ -1,4 +1,4 @@
-## **Table name is `quick-tips`**
+
 The `quick-tips` table provides a collection of short, actionable suggestions for users navigating the system. It offers guidance on common tasks like searching verses, analyzing roots, and using advanced search functions.
 
 ### **Analysis of the `quick-tips` Table**

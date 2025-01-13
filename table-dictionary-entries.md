@@ -1,4 +1,4 @@
-## **Table name is `dictionary-entries`**
+
 The `dictionary-entries` table acts as a lexicon for the Qur'an, cataloging definitions, transliterations, and related forms of words. It is a foundational resource for both linguistic analysis and translation work.
 
 ### **Analysis of the `dictionary-entries` Table**

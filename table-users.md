@@ -1,4 +1,4 @@
-## **Table name is `users`**
+
 The `users` table stores user account details, including login credentials, preferences, and activity data. It is a core component of user management, supporting authentication and personalization features.
 
 ### **Analysis of the `users` Table**

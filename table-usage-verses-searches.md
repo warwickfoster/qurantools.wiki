@@ -1,4 +1,4 @@
-## **Table name is `usage-verses-searches`**
+
 This table logs searches performed by users for specific verses or queries, capturing metadata like referring pages and timestamps. It provides an audit trail of search behavior, useful for understanding user needs and refining search algorithms.
 
 ### **Analysis of the `usage-verses-searches` Table**

@@ -1,4 +1,4 @@
-## **Table name is `formula-archetype-list-lower`**
+
 The `formula-archetype-list-lower` table organizes formulaic expressions by their archetypal forms, categorizing repeated patterns into simplified or "lower-case" structures for linguistic generalization. It is instrumental in recognizing underlying archetypes in the Qur'an's repetitive stylistic elements.
 
 ### **Analysis of the `formula-archetype-list-lower` Table**

@@ -1,4 +1,4 @@
-## **Table name is `render-formulaic-density-summaries`**
+
 This table summarizes data on formulaic density within the Qur'an, categorizing it by root structures and lemmas. It supports linguistic studies on the prevalence and distribution of formulaic language across chapters and contexts.
 
 ### **Analysis of the `render-formulaic-density-summaries` Table**

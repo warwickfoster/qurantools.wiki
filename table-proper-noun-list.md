@@ -1,4 +1,4 @@
-## **Table name is `proper-noun-list`**
+
 The `proper-noun-list` table catalogs proper nouns found in the Qur'an, along with their transliterations, alternative spellings, and associated Arabic script. This dataset is instrumental in identifying and analyzing references to key individuals, places, and entities within the text.
 
 ### **Analysis of the `proper-noun-list` Table**

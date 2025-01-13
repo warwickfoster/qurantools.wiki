@@ -1,4 +1,4 @@
-## **Table name is `sura-data`**
+
 This table provides metadata about each sura (chapter) in the Qur'an, including the number of verses, thematic classification, and provenance (Meccan or Medinan). It serves as a guide to the structural organization of the Qur'an.
 
 ### **Analysis of the `sura-data` Table**

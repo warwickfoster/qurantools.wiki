@@ -1,4 +1,4 @@
-## **Table name is `tagged-verses`**
+
 The `tagged-verses` table tracks associations between user-defined tags and specific Qur'anic verses. It supports custom annotations and thematic exploration of the text.
 
 ### Column Descriptions 

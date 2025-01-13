@@ -1,4 +1,4 @@
-## **Table name is `translation-list`**
+
 The `translation-list` table catalogs translations of the Qur'an, detailing the translator, publication date, and descriptive notes. It allows users to explore and compare different interpretive perspectives on the text.
 
 ### **Analysis of the `translation-list` Table**

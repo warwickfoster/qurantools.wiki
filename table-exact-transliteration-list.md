@@ -1,4 +1,4 @@
-## **Table name is `exact-transliteration-list`**
+
 The `exact-transliteration-list` table contains transliterated versions of Arabic words from the Qur'an, using standardized Latin scripts. This is especially useful for linguistic studies and for readers unfamiliar with the Arabic script who wish to study the Qur'an's phonetics and structure.
 
 ### **Analysis of the `exact-transliteration-list` Table**

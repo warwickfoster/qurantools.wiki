@@ -1,4 +1,4 @@
-## **Table name is `intertextual sources`**
+
 The `intertextual sources` table documents connections between Qur'anic verses and external texts, providing bibliographic references and source language data. This table supports comparative studies, highlighting the intertextuality of the Qur'an with earlier scriptures and traditions.
 
 ### **Analysis of the `intertextual sources` Table**

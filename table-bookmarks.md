@@ -1,4 +1,4 @@
-## **Table name is `bookmarks`**
+
 This table allows users to save and manage bookmarks for specific verses or sections of the Qur'an, including timestamped metadata. It is a useful feature for revisiting and studying key passages.
 
 ### Column Descriptions 

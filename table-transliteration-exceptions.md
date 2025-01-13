@@ -1,4 +1,4 @@
-## **Table name is `transliteration-exceptions`**
+
 The `transliteration-exceptions` table defines exceptions in standard transliteration rules, capturing unique cases where a word is rendered differently for linguistic or contextual reasons. It ensures consistency and accuracy in transliteration output.
 
 ### **Analysis of the `transliteration-exceptions` Table**

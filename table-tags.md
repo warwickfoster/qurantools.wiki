@@ -1,4 +1,4 @@
-## **Table name is `tags`**
+
 The `tags` table enables users to categorize and label verses or content, storing tag names, colors, and related metadata. This functionality facilitates personalized organization and retrieval of content.
 
 ### Column Descriptions 

@@ -1,4 +1,4 @@
-## **Table name is `exact-arabic-list`**
+
 The `exact-arabic-list` table provides a precise list of Arabic words in their original script, extracted from the Qur'an. It is used to ensure textual accuracy and facilitate analyses requiring direct access to the Qur'an's language.
 
 ### **Analysis of the `exact-arabic-list` Table**

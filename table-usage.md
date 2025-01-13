@@ -1,4 +1,4 @@
-## **Table name is `usage`**
+
 The `usage` table tracks user activity, including the pages they load, timestamps, and associated metadata. It provides insights into user behavior and system utilization, aiding in feature optimization and user experience improvements.
 
 ### **Analysis of the `usage` Table**

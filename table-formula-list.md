@@ -1,4 +1,4 @@
-## **Table name is `formula-list`**
+
 The `formula-list` table contains a comprehensive catalog of repeated phrases or formulae in the Qur'an. It captures patterns of words or phrases that recur throughout the text and provides details on their frequency, position, and context. This table is essential for identifying formulaic structures used in linguistic, thematic, and rhetorical analyses of the Qur'an.
 
 ### **Analysis of the `formula-list` Table**

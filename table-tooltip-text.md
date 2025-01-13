@@ -1,4 +1,4 @@
-## **Table name is `tooltip-text`**
+
 This table contains text for tooltips displayed in the system, providing concise explanations of features or data points. It enhances the user interface by offering quick and context-sensitive help.
 
 ### **Analysis of the `tooltip-text` Table**

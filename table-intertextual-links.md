@@ -1,4 +1,4 @@
-## **Table name is `intertextual links`**
+
 The `intertextual links` table documents references and connections between Qur'anic verses and external texts or traditions. It includes source details, bibliographic references, and text comparisons, supporting studies on the Qur'an's historical and literary context.
 
 ### **Analysis of the `intertextual links` Table**

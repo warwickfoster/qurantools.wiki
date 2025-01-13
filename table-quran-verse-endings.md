@@ -1,4 +1,4 @@
-## **Table name is `quran-verse-endings`**
+
 The `quran-verse-endings` table focuses on the rhyming and stylistic structures at the end of Qur'anic verses. It documents verse-ending patterns, including linguistic and phonetic features, and is vital for studying Qur'anic rhyme and rhythm.
 
 ### **Analysis of the `quran-verse-endings` Table**
