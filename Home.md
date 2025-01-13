@@ -28,7 +28,7 @@ The following is a AI back translation of the data in the sotrage lay compiled b
   - [**Table translation-list**](Table-Translation-List.md) - The translation-list table catalogs translations of the Qur'an, detailing the translator, publication date, and descriptive notes. It allows users to explore and compare different interpretive perspectives on the text.
   - [**Table transliteration-exceptions**](Table-Transliteration-Exceptions.md) - The transliteration-exceptions table defines exceptions in standard transliteration rules, capturing unique cases where a word is rendered differently for linguistic or contextual reasons. It ensures consistency and accuracy in transliteration output.
   - [**Table usage-verses-searches**](Table-Usage-Verses-Searches.md) - This table logs searches performed by users for specific verses or queries, capturing metadata like referring pages and timestamps. It provides an audit trail of search behavior, useful for understanding user needs and refining search algorithms.
-# **Application Specific Tables**()
+# **Application Specific Tables**
   - [**Table failed-searches**](Table-Failed-Searches.md) - The failed-searches table logs unsuccessful user search queries, capturing details like the timestamp and user ID. This data helps in improving the search functionality by identifying gaps or user challenges in retrieving relevant results.
   - [**Table help-page-links**](Table-Help-Page-Links.md) - This table contains metadata about help pages, including titles and URLs, allowing for easy navigation and access to user guides. It serves as a resource for assisting users in understanding system functionalities and features.
   - [**Table login-logs**](Table-Login-Logs.md) - The login-logs table records user login activity, including timestamps, IP addresses, and user information. This data is vital for security audits and tracking user access patterns.
@@ -36,7 +36,7 @@ The following is a AI back translation of the data in the sotrage lay compiled b
   - [**Table tooltip-text**](Table-Tooltip-Text.md) - This table contains text for tooltips displayed in the system, providing concise explanations of features or data points. It enhances the user interface by offering quick and context-sensitive help.
   - [**Table usage**](Table-Usage.md) - The usage table tracks user activity, including the pages they load, timestamps, and associated metadata. It provides insights into user behavior and system utilization, aiding in feature optimization and user experience improvements.
   - [**Table users**](Table-Users.md) - The users table stores user account details, including login credentials, preferences, and activity data. It is a core component of user management, supporting authentication and personalization features.
-# **Application Specific Tables with no tables**()
+# **Application Specific Tables with no tables**
   - [**Table bookmarks**](Table-Bookmarks.md) - This table allows users to save and manage bookmarks for specific verses or sections of the Qur'an, including timestamped metadata. It is a useful feature for revisiting and studying key passages.
   - [**Table history**](Table-History.md) - The history table records user activity history, such as recently viewed verses or pages. It provides a convenient way for users to revisit previously accessed content.
   - [**Table messages**](Table-Messages.md) - This table records system-generated messages sent to users, including their content, expiration dates, and status 
