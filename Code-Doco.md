@@ -1,5 +1,3 @@
-# Code Doco
-
 ## [app\browse_sura.php](app\browse_sura.php)
 
 This PHP file appears to be part of a web application for conducting searches on the Quran's text. It's responsible for generating a dynamic search form which users can use to construct their queries.
