@@ -128,7 +128,7 @@ This table provides clarity on the users, their roles, and how their stories ali
 ## C1 Context Diagram
 
 ```mermaid
-graph TD
+graph TD LR
     subgraph Application
         System[Quran Tools Application]
     end
