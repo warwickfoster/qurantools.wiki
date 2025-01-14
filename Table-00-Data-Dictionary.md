@@ -3,7 +3,6 @@ The following is a AI back translation of the data in the sotrage lay compiled b
 
 **Table of Contents**  
 
-
 # **Quran Data**
   - [**Table buckwalter-encoding**](Table-Buckwalter-Encoding) - The buckwalter-encoding table serves as a reference for transliterating Arabic text into Latin characters using the Buckwalter system. This standardized mapping is widely used in computational linguistic studies and text processing of Arabic.
   - [**Table dictionary-entries**](Table-Dictionary-Entries) - The dictionary-entries table acts as a lexicon for the Qur'an, cataloging definitions, transliterations, and related forms of words. It is a foundational resource for both linguistic analysis and translation work.
