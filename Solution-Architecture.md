@@ -72,30 +72,30 @@ Here’s a table of **user stories (US)** with their corresponding functional re
 
 Here’s the **User Stories Table** in the requested format:
 
-| **User Story ID** | **User Story**                                                                                                                                       | **Functional Requirements Referenced**                |
-|--------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------|
-| **US005**          | I want to search for specific narrative patterns in the Qur'an so that I can analyze their frequency and variation.                                 | FR005, FR035, FR020                                   |
-| **US010**          | I want to visualize formulaic patterns across chapters of the Qur'an to better understand oral tradition structures.                                | FR035, FR040, FR070                                   |
-| **US015**          | I want to compare multiple retellings of a story side-by-side to identify common themes and motifs.                                                | FR005, FR050, FR045                                   |
-| **US020**          | I want to customize filters to narrow down specific thematic elements in the Qur'an for targeted research.                                          | FR065, FR070, FR055                                   |
-| **US025**          | I want to export comparative insights and visualization results for my classroom presentations.                                                     | FR050, FR085                                          |
-| **US030**          | I want to link insights with external linguistic tools for broader text analysis projects.                                                         | FR055, FR080                                          |
-| **US035**          | I want the system to allow easy integration of new datasets to expand research capabilities over time.                                              | FR095, FR040                                          |
-| **US040**          | I want to track changes in narratives over time to understand how oral traditions shaped textual evolution.                                         | FR010, FR015, FR060                                   |
-| **US045**          | I want to switch between languages in the interface to perform text analysis in my native language.                                                 | FR025, FR070                                          |
-| **US050**          | I want to trace cross-references between Qur'anic narratives and Biblical traditions to explore intertextuality.                                    | FR060, FR050, FR065                                   |
-| **US055**          | I want dynamic dashboards for visualizing insights from text and metadata for decision-making.                                                     | FR040, FR070, FR050                                   |
-| **US060**          | I want to annotate and share insights with colleagues to promote collaborative research.                                                           | FR080, FR065                                          |
-| **US065**          | I want offline access to specific saved queries and results so I can continue research without an internet connection.                             | FR070, FR075                                          |
-| **US070**          | I want to ensure compliance with GDPR and other standards for user data collection and storage.                                                    | FR015, FR045                                          |
-| **US075**          | I want to deploy the system on both cloud and on-premise infrastructures based on organizational policies.                                          | FR095, FR085, FR100                                   |
-| **US080**          | I want to create custom lists of Qur'anic verses with annotations for teaching purposes.                                                           | FR065, FR070, FR045                                   |
-| **US085**          | I want a user-friendly interface to perform searches and analyses without requiring technical expertise.                                            | FR070, FR035, FR065                                   |
-| **US090**          | I want to implement version control and lineage tracking for narrative variations so that changes in narratives can be monitored and restored.      | FR015                                                |
-| **US095**          | I want the system to perform automated backups regularly to ensure data recovery in case of system failure.                                         | FR060                                                |
-| **US100**          | I want to ensure the platform is scalable to handle growing corpora of texts, translations, and oral materials, so that it remains performant.      | FR100                                                |
+Here’s the updated **User Story Table** with a better description format:
 
-
+| **User Story ID** | **User Story**                                                                                                              | **Functional Requirements Referenced**                |
+|--------------------|----------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------|
+| **US005**          | As a **Researcher**, I want to search for specific narrative patterns in the Qur'an so that I can analyze their frequency and variation. | FR005, FR035, FR020                                   |
+| **US010**          | As a **Linguist**, I want to visualize formulaic patterns across chapters of the Qur'an to better understand oral tradition structures. | FR035, FR040, FR070                                   |
+| **US015**          | As a **Student**, I want to compare multiple retellings of a story side-by-side to identify common themes and motifs.       | FR005, FR050, FR045                                   |
+| **US020**          | As a **Scholar**, I want to customize filters to narrow down specific thematic elements in the Qur'an for targeted research. | FR065, FR070, FR055                                   |
+| **US025**          | As a **Teacher**, I want to export comparative insights and visualization results for my classroom presentations.           | FR050, FR085                                          |
+| **US030**          | As an **Interdisciplinary Researcher**, I want to link insights with external linguistic tools for broader text analysis projects. | FR055, FR080                                          |
+| **US035**          | As a **Developer**, I want the system to allow easy integration of new datasets to expand research capabilities over time.   | FR095, FR040                                          |
+| **US040**          | As a **Historian**, I want to track changes in narratives over time to understand how oral traditions shaped textual evolution. | FR010, FR015, FR060                                   |
+| **US045**          | As a **Multilingual User**, I want to switch between languages in the interface to perform text analysis in my native language. | FR025, FR070                                          |
+| **US050**          | As a **Theologian**, I want to trace cross-references between Qur'anic narratives and Biblical traditions to explore intertextuality. | FR060, FR050, FR065                                   |
+| **US055**          | As a **Data Analyst**, I want dynamic dashboards for visualizing insights from text and metadata for decision-making.       | FR040, FR070, FR050                                   |
+| **US060**          | As a **Content Contributor**, I want to annotate and share insights with colleagues to promote collaborative research.      | FR080, FR065                                          |
+| **US065**          | As a **User**, I want offline access to specific saved queries and results so I can continue research without an internet connection. | FR070, FR075                                          |
+| **US070**          | As a **Data Privacy Officer**, I want to ensure compliance with GDPR and other standards for user data collection and storage. | FR015, FR045                                          |
+| **US075**          | As an **IT Administrator**, I want to deploy the system on both cloud and on-premise infrastructures based on organizational policies. | FR095, FR085, FR100                                   |
+| **US080**          | As a **Qur'an Educator**, I want to create custom lists of Qur'anic verses with annotations for teaching purposes.          | FR065, FR070, FR045                                   |
+| **US085**          | As a **Casual User**, I want a user-friendly interface to perform searches and analyses without requiring technical expertise. | FR070, FR035, FR065                                   |
+| **US090**          | As an **IT Administrator**, I want to implement version control and lineage tracking for narrative variations so that changes can be monitored and restored. | FR015                                                |
+| **US095**          | As an **IT Administrator**, I want the system to perform automated backups regularly to ensure data recovery in case of system failure. | FR060                                                |
+| **US100**          | As a **Developer**, I want to ensure the platform is scalable to handle growing corpora of texts, translations, and oral materials so that it remains performant. | FR100                                                |
 
 This table ensures traceability of user stories back to the functional requirements they derive from. 
 
@@ -128,32 +128,33 @@ This table provides clarity on the users, their roles, and how their stories ali
 ## C1 Context Diagram
 
 ```mermaid
-graph TD LR
+graph TD
     subgraph Application
         System[Quran Tools Application]
     end
 
-    User1[Researcher]
-    User2[Linguist]
-    User3[Student]
-    User4[Scholar]
-    User5[Teacher]
-    User6[Theologian]
-    User7[Casual User]
-    User8[IT Administrator]
-    User9[Content Contributor]
-    User10[Data Privacy Officer]
+    User1[Researcher] -->|"Search and analyze narrative patterns"|System
+    User2[Linguist] -->|"Visualize linguistic and formulaic patterns"|System
+    User3[Student] -->|"Compare retellings of narratives"|System
+    User4[Scholar] -->|"Filter and customize thematic research queries"|System
+    User5[Teacher] -->|"Export insights for teaching and presentations"|System
+    User6[Theologian] -->|"Trace intertextual references and themes"|System
+    User7[Casual User] -->|"Perform simple searches and analyses"|System
+    User8[IT Administrator] -->|"Configure and maintain system infrastructure"|System
+    User9[Content Contributor] -->|"Contribute annotations and collaborative insights"|System
+    User10[Data Privacy Officer] -->|"Ensure compliance with data privacy regulations"|System
 
-    User1 -->|"Search and analyze narrative patterns"|System
-    User2 -->|"Visualize linguistic and formulaic patterns"|System
-    User3 -->|"Compare retellings of narratives"|System
-    User4 -->|"Filter and customize thematic research queries"|System
-    User5 -->|"Export insights for teaching and presentations"|System
-    User6 -->|"Trace intertextual references and themes"|System
-    User7 -->|"Perform simple searches and analyses"|System
-    User8 -->|"Configure and maintain system infrastructure"|System
-    User9 -->|"Contribute annotations and collaborative insights"|System
-    User10 -->|"Ensure compliance with data privacy regulations"|System
+    style System fill:#f9f9f9,stroke:#333,stroke-width:2px
+    style User1 fill:#d1e8ff,stroke:#333,stroke-width:1px
+    style User2 fill:#d1e8ff,stroke:#333,stroke-width:1px
+    style User3 fill:#d1e8ff,stroke:#333,stroke-width:1px
+    style User4 fill:#d1e8ff,stroke:#333,stroke-width:1px
+    style User5 fill:#d1e8ff,stroke:#333,stroke-width:1px
+    style User6 fill:#d1e8ff,stroke:#333,stroke-width:1px
+    style User7 fill:#d1e8ff,stroke:#333,stroke-width:1px
+    style User8 fill:#d1e8ff,stroke:#333,stroke-width:1px
+    style User9 fill:#d1e8ff,stroke:#333,stroke-width:1px
+    style User10 fill:#d1e8ff,stroke:#333,stroke-width:1px
 ```
 
 # Appendix 
