@@ -1,4 +1,4 @@
-### File: [app/help\bookmarks.php](https://github.com/andygbannister/qurantools/tree/main/app/help/bookmarks.php 
+### File: [app/help\bookmarks.php](https://github.com/andygbannister/qurantools/tree/main/app/help/bookmarks.php)
  
 **Bookmarks in Qur'an Tools**
 

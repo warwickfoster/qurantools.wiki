@@ -1,4 +1,4 @@
-### File: [app/library/print_control.php](https://github.com/andygbannister/qurantools/tree/main/app/library/print_control.php 
+### File: [app/library/print_control.php](https://github.com/andygbannister/qurantools/tree/main/app/library/print_control.php)
  
 **Purpose**
 

@@ -1,4 +1,4 @@
-### File: [app/charts\chart_grammatical.php](https://github.com/andygbannister/qurantools/tree/main/app/charts/chart_grammatical.php 
+### File: [app/charts\chart_grammatical.php](https://github.com/andygbannister/qurantools/tree/main/app/charts/chart_grammatical.php)
  
 **Purpose**
 

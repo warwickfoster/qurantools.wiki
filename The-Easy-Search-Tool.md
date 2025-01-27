@@ -1,4 +1,4 @@
-### File: [app/library/footer.php](https://github.com/andygbannister/qurantools/tree/main/app/library/footer.php 
+### File: [app/library/footer.php](https://github.com/andygbannister/qurantools/tree/main/app/library/footer.php)
  
 **Purpose**
 

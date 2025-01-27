@@ -1,4 +1,4 @@
-### File: [app/library/gtm_body.php](https://github.com/andygbannister/qurantools/tree/main/app/library/gtm_body.php 
+### File: [app/library/gtm_body.php](https://github.com/andygbannister/qurantools/tree/main/app/library/gtm_body.php)
  
 **Purpose**
 

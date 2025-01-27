@@ -1,4 +1,4 @@
-### File: [app/library/flash.php](https://github.com/andygbannister/qurantools/tree/main/app/library/flash.php 
+### File: [app/library/flash.php](https://github.com/andygbannister/qurantools/tree/main/app/library/flash.php)
  
 **Purpose**
 

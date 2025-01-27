@@ -1,4 +1,4 @@
-### File: [app/help\formulaic-density-and-usage-statistics-per-sura.php](https://github.com/andygbannister/qurantools/tree/main/app/help/formulaic-density-and-usage-statistics-per-sura.php 
+### File: [app/help\formulaic-density-and-usage-statistics-per-sura.php](https://github.com/andygbannister/qurantools/tree/main/app/help/formulaic-density-and-usage-statistics-per-sura.php)
  
 **Help: Formulaic Density and Usage Statistics per Sura**
 

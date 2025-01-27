@@ -1,4 +1,4 @@
-### File: [app/library/database.php](https://github.com/andygbannister/qurantools/tree/main/app/library/database.php 
+### File: [app/library/database.php](https://github.com/andygbannister/qurantools/tree/main/app/library/database.php)
  
 **Purpose**
 

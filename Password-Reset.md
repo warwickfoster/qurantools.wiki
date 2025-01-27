@@ -1,4 +1,4 @@
-### File: [app/help\number-of-different-verse-ending-rhyme-patterns-per-sura.php](https://github.com/andygbannister/qurantools/tree/main/app/help/number-of-different-verse-ending-rhyme-patterns-per-sura.php 
+### File: [app/help\number-of-different-verse-ending-rhyme-patterns-per-sura.php](https://github.com/andygbannister/qurantools/tree/main/app/help/number-of-different-verse-ending-rhyme-patterns-per-sura.php)
  
 **Page Title** Number of Different Verse Ending (Rhyme) Patterns per Sura
 

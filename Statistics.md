@@ -1,4 +1,4 @@
-### File: [app/help\word-association-tool.php](https://github.com/andygbannister/qurantools/tree/main/app/help/word-association-tool.php 
+### File: [app/help\word-association-tool.php](https://github.com/andygbannister/qurantools/tree/main/app/help/word-association-tool.php)
  
 **The Word Association Tool**
 

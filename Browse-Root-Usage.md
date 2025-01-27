@@ -1,4 +1,4 @@
-### File: [app/admin\user_management.php](https://github.com/andygbannister/qurantools/tree/main/app/admin/user_management.php 
+### File: [app/admin\user_management.php](https://github.com/andygbannister/qurantools/tree/main/app/admin/user_management.php)
  
 **Purpose**
 

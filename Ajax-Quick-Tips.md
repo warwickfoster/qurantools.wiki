@@ -1,4 +1,4 @@
-### File: [app/preferences.php](https://github.com/andygbannister/qurantools/tree/main/app/preferences.php 
+### File: [app/preferences.php](https://github.com/andygbannister/qurantools/tree/main/app/preferences.php)
  
 **Purpose**
 

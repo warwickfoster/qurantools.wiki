@@ -1,4 +1,4 @@
-### File: [app/library/verse_parse.php](https://github.com/andygbannister/qurantools/tree/main/app/library/verse_parse.php 
+### File: [app/library/verse_parse.php](https://github.com/andygbannister/qurantools/tree/main/app/library/verse_parse.php)
  
 **Purpose**
 

@@ -1,4 +1,4 @@
-### File: [app/help\analysing-verses-and-search-results.php](https://github.com/andygbannister/qurantools/tree/main/app/help/analysing-verses-and-search-results.php 
+### File: [app/help\analysing-verses-and-search-results.php](https://github.com/andygbannister/qurantools/tree/main/app/help/analysing-verses-and-search-results.php)
  
 **Analysing Verses and Search Results in Qur'an Tools**
 

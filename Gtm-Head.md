@@ -1,4 +1,4 @@
-### File: [app/help\advanced-searching.php](https://github.com/andygbannister/qurantools/tree/main/app/help/advanced-searching.php 
+### File: [app/help\advanced-searching.php](https://github.com/andygbannister/qurantools/tree/main/app/help/advanced-searching.php)
  
 **Purpose**
 

@@ -1,4 +1,4 @@
-### File: [app/help\welcome-to-quran-tools.php](https://github.com/andygbannister/qurantools/tree/main/app/help/welcome-to-quran-tools.php 
+### File: [app/help\welcome-to-quran-tools.php](https://github.com/andygbannister/qurantools/tree/main/app/help/welcome-to-quran-tools.php)
  
 **Welcome to Qur'an Tools Help**
 

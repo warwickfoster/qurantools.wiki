@@ -1,4 +1,4 @@
-### File: [app/help\the-verse-browser-in-detail.php](https://github.com/andygbannister/qurantools/tree/main/app/help/the-verse-browser-in-detail.php 
+### File: [app/help\the-verse-browser-in-detail.php](https://github.com/andygbannister/qurantools/tree/main/app/help/the-verse-browser-in-detail.php)
  
 **Summary**
 

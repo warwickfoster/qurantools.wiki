@@ -1,4 +1,4 @@
-### File: [app/counts\count_all_roots.php](https://github.com/andygbannister/qurantools/tree/main/app/counts/count_all_roots.php 
+### File: [app/counts\count_all_roots.php](https://github.com/andygbannister/qurantools/tree/main/app/counts/count_all_roots.php)
  
 **Purpose**
 

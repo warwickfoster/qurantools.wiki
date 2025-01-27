@@ -1,4 +1,4 @@
-### File: [app/help\arabic-letters-transliterations-and-encodings.php](https://github.com/andygbannister/qurantools/tree/main/app/help/arabic-letters-transliterations-and-encodings.php 
+### File: [app/help\arabic-letters-transliterations-and-encodings.php](https://github.com/andygbannister/qurantools/tree/main/app/help/arabic-letters-transliterations-and-encodings.php)
  
 **Arabic Character Encoding Table**
 

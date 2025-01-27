@@ -1,4 +1,4 @@
-### File: [app/tag_manager.php](https://github.com/andygbannister/qurantools/tree/main/app/tag_manager.php 
+### File: [app/tag_manager.php](https://github.com/andygbannister/qurantools/tree/main/app/tag_manager.php)
  
 **Purpose**
 

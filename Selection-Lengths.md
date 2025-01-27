@@ -1,4 +1,4 @@
-### File: [app/help\viewing-a-quran-passage.php](https://github.com/andygbannister/qurantools/tree/main/app/help/viewing-a-quran-passage.php 
+### File: [app/help\viewing-a-quran-passage.php](https://github.com/andygbannister/qurantools/tree/main/app/help/viewing-a-quran-passage.php)
  
 **Viewing a Qur'an Passage**
 

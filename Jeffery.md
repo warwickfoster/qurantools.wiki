@@ -1,4 +1,4 @@
-### File: [app/help\chart-of-intertextual-links-per-source.php](https://github.com/andygbannister/qurantools/tree/main/app/help/chart-of-intertextual-links-per-source.php 
+### File: [app/help\chart-of-intertextual-links-per-source.php](https://github.com/andygbannister/qurantools/tree/main/app/help/chart-of-intertextual-links-per-source.php)
  
 **Chart of Intertextual Links per Source**
 

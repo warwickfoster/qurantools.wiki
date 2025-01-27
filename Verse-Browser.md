@@ -1,4 +1,4 @@
-### File: [app/library/messages.php](https://github.com/andygbannister/qurantools/tree/main/app/library/messages.php 
+### File: [app/library/messages.php](https://github.com/andygbannister/qurantools/tree/main/app/library/messages.php)
  
 **Purpose**
 

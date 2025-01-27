@@ -1,4 +1,4 @@
-### File: [app/ajax\ajax_clear_flash.php](https://github.com/andygbannister/qurantools/tree/main/app/ajax/ajax_clear_flash.php 
+### File: [app/ajax\ajax_clear_flash.php](https://github.com/andygbannister/qurantools/tree/main/app/ajax/ajax_clear_flash.php)
  
 **Purpose**
 

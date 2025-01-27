@@ -1,4 +1,4 @@
-### File: [app/selection_counts.php](https://github.com/andygbannister/qurantools/tree/main/app/selection_counts.php 
+### File: [app/selection_counts.php](https://github.com/andygbannister/qurantools/tree/main/app/selection_counts.php)
  
 **Purpose**
 

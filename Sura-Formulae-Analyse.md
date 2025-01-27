@@ -1,4 +1,4 @@
-### File: [app/help\word-lists-lemmata.php](https://github.com/andygbannister/qurantools/tree/main/app/help/word-lists-lemmata.php 
+### File: [app/help\word-lists-lemmata.php](https://github.com/andygbannister/qurantools/tree/main/app/help/word-lists-lemmata.php)
  
 **List All Lemmata**
 

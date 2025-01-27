@@ -1,4 +1,4 @@
-### File: [app/help\preferences.php](https://github.com/andygbannister/qurantools/tree/main/app/help/preferences.php 
+### File: [app/help\preferences.php](https://github.com/andygbannister/qurantools/tree/main/app/help/preferences.php)
  
 **Preferences Page**
 

@@ -1,4 +1,4 @@
-### File: [app/help\formulaic-diversity-per-sura-chart.php](https://github.com/andygbannister/qurantools/tree/main/app/help/formulaic-diversity-per-sura-chart.php 
+### File: [app/help\formulaic-diversity-per-sura-chart.php](https://github.com/andygbannister/qurantools/tree/main/app/help/formulaic-diversity-per-sura-chart.php)
  
 **Purpose**
 

@@ -1,4 +1,4 @@
-### File: [app/help\looking-up-a-passage.php](https://github.com/andygbannister/qurantools/tree/main/app/help/looking-up-a-passage.php 
+### File: [app/help\looking-up-a-passage.php](https://github.com/andygbannister/qurantools/tree/main/app/help/looking-up-a-passage.php)
  
 **How to Lookup a Qur'an Passage**
 

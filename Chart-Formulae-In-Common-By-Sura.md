@@ -1,4 +1,4 @@
-### File: [app/ajax\ajax_home_page_commands_help_tips.php](https://github.com/andygbannister/qurantools/tree/main/app/ajax/ajax_home_page_commands_help_tips.php 
+### File: [app/ajax\ajax_home_page_commands_help_tips.php](https://github.com/andygbannister/qurantools/tree/main/app/ajax/ajax_home_page_commands_help_tips.php)
  
 **Command List for Qur'an Tools**
 

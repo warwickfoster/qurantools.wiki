@@ -1,4 +1,4 @@
-### File: [app/charts\chart_formulaic_density.php](https://github.com/andygbannister/qurantools/tree/main/app/charts/chart_formulaic_density.php 
+### File: [app/charts\chart_formulaic_density.php](https://github.com/andygbannister/qurantools/tree/main/app/charts/chart_formulaic_density.php)
  
 **Purpose**
 

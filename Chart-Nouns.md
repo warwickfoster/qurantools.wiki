@@ -1,4 +1,4 @@
-### File: [app/ajax\ajax_tag_remove.php](https://github.com/andygbannister/qurantools/tree/main/app/ajax/ajax_tag_remove.php 
+### File: [app/ajax\ajax_tag_remove.php](https://github.com/andygbannister/qurantools/tree/main/app/ajax/ajax_tag_remove.php)
  
 **Purpose**
 

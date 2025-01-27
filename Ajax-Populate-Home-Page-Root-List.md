@@ -1,4 +1,4 @@
-### File: [app/index.php](https://github.com/andygbannister/qurantools/tree/main/app/index.php 
+### File: [app/index.php](https://github.com/andygbannister/qurantools/tree/main/app/index.php)
  
 **Purpose**
 

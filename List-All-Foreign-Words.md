@@ -1,4 +1,4 @@
-### File: [app/help\foreign-words-vocabulary-per-sura-chart.php](https://github.com/andygbannister/qurantools/tree/main/app/help/foreign-words-vocabulary-per-sura-chart.php 
+### File: [app/help\foreign-words-vocabulary-per-sura-chart.php](https://github.com/andygbannister/qurantools/tree/main/app/help/foreign-words-vocabulary-per-sura-chart.php)
  
 **Chart of Number of Loanwords per Sura**
 

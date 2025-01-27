@@ -1,4 +1,4 @@
-### File: [app/charts\chart_rhyme_verse_endings.php](https://github.com/andygbannister/qurantools/tree/main/app/charts/chart_rhyme_verse_endings.php 
+### File: [app/charts\chart_rhyme_verse_endings.php](https://github.com/andygbannister/qurantools/tree/main/app/charts/chart_rhyme_verse_endings.php)
  
 **Purpose**
 

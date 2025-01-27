@@ -1,4 +1,4 @@
-### File: [app/charts\chart_root_usage.php](https://github.com/andygbannister/qurantools/tree/main/app/charts/chart_root_usage.php 
+### File: [app/charts\chart_root_usage.php](https://github.com/andygbannister/qurantools/tree/main/app/charts/chart_root_usage.php)
  
 **Purpose**
 

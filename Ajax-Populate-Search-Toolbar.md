@@ -1,4 +1,4 @@
-### File: [app/maintenance.php](https://github.com/andygbannister/qurantools/tree/main/app/maintenance.php 
+### File: [app/maintenance.php](https://github.com/andygbannister/qurantools/tree/main/app/maintenance.php)
  
 **Purpose**
 

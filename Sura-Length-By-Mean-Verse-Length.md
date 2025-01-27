@@ -1,4 +1,4 @@
-### File: [app/help\word-lists-proper-nouns.php](https://github.com/andygbannister/qurantools/tree/main/app/help/word-lists-proper-nouns.php 
+### File: [app/help\word-lists-proper-nouns.php](https://github.com/andygbannister/qurantools/tree/main/app/help/word-lists-proper-nouns.php)
  
 **Purpose**
 

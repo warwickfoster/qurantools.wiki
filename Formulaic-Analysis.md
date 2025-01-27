@@ -1,4 +1,4 @@
-### File: [app/dictionary\lane.php](https://github.com/andygbannister/qurantools/tree/main/app/dictionary/lane.php 
+### File: [app/dictionary\lane.php](https://github.com/andygbannister/qurantools/tree/main/app/dictionary/lane.php)
  
 **Purpose**
 

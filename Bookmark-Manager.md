@@ -1,4 +1,4 @@
-### File: [app/admin\parsing_tagger.php](https://github.com/andygbannister/qurantools/tree/main/app/admin/parsing_tagger.php 
+### File: [app/admin\parsing_tagger.php](https://github.com/andygbannister/qurantools/tree/main/app/admin/parsing_tagger.php)
  
 **Purpose**
 

@@ -1,4 +1,4 @@
-### File: [app/auth\request_password_reset.php](https://github.com/andygbannister/qurantools/tree/main/app/auth/request_password_reset.php 
+### File: [app/auth\request_password_reset.php](https://github.com/andygbannister/qurantools/tree/main/app/auth/request_password_reset.php)
  
 **Purpose**
 

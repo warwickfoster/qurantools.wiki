@@ -1,4 +1,4 @@
-### File: [app/404.php](https://github.com/andygbannister/qurantools/tree/main/app/404.php 
+### File: [app/404.php](https://github.com/andygbannister/qurantools/tree/main/app/404.php)
 
 **Purpose**
 

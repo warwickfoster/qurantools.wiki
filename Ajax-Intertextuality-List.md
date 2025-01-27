@@ -1,4 +1,4 @@
-### File: [app/easy_search.php](https://github.com/andygbannister/qurantools/tree/main/app/easy_search.php 
+### File: [app/easy_search.php](https://github.com/andygbannister/qurantools/tree/main/app/easy_search.php)
  
 **Purpose**
 

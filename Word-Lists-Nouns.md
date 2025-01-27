@@ -1,4 +1,4 @@
-### File: [app/library/database\user_functions.php](https://github.com/andygbannister/qurantools/tree/main/app/library/database/user_functions.php 
+### File: [app/library/database\user_functions.php](https://github.com/andygbannister/qurantools/tree/main/app/library/database/user_functions.php)
  
 **Purpose**
 

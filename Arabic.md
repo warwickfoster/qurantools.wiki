@@ -1,4 +1,4 @@
-### File: [app/zeitgeist.php](https://github.com/andygbannister/qurantools/tree/main/app/zeitgeist.php 
+### File: [app/zeitgeist.php](https://github.com/andygbannister/qurantools/tree/main/app/zeitgeist.php)
  
 **Purpose**
 

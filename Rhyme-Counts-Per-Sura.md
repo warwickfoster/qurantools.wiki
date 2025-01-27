@@ -1,4 +1,4 @@
-### File: [app/help\tags.php](https://github.com/andygbannister/qurantools/tree/main/app/help/tags.php 
+### File: [app/help\tags.php](https://github.com/andygbannister/qurantools/tree/main/app/help/tags.php)
  
 **Tagging System in Qur'an Tools**
 

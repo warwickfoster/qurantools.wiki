@@ -1,4 +1,4 @@
-### File: [app/library/mail_functions.php](https://github.com/andygbannister/qurantools/tree/main/app/library/mail_functions.php 
+### File: [app/library/mail_functions.php](https://github.com/andygbannister/qurantools/tree/main/app/library/mail_functions.php)
  
 **Purpose**
 

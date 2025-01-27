@@ -1,4 +1,4 @@
-### File: [app/rhyme\sura_rhyme_analysis.php](https://github.com/andygbannister/qurantools/tree/main/app/rhyme/sura_rhyme_analysis.php 
+### File: [app/rhyme\sura_rhyme_analysis.php](https://github.com/andygbannister/qurantools/tree/main/app/rhyme/sura_rhyme_analysis.php)
 
 **Purpose**
 

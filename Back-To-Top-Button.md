@@ -1,4 +1,4 @@
-### File: [app/admin\page_usage_statistics.php](https://github.com/andygbannister/qurantools/tree/main/app/admin/page_usage_statistics.php 
+### File: [app/admin\page_usage_statistics.php](https://github.com/andygbannister/qurantools/tree/main/app/admin/page_usage_statistics.php)
  
 **Purpose**
 

@@ -1,4 +1,4 @@
-### File: [app/help\formulae-in-common-chart.php](https://github.com/andygbannister/qurantools/tree/main/app/help/formulae-in-common-chart.php 
+### File: [app/help\formulae-in-common-chart.php](https://github.com/andygbannister/qurantools/tree/main/app/help/formulae-in-common-chart.php)
  
 **Help: Formulae in Common Chart**
 

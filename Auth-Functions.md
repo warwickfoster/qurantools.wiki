@@ -1,4 +1,4 @@
-### File: [app/admin\lemmata_correction_tool.php](https://github.com/andygbannister/qurantools/tree/main/app/admin/lemmata_correction_tool.php 
+### File: [app/admin\lemmata_correction_tool.php](https://github.com/andygbannister/qurantools/tree/main/app/admin/lemmata_correction_tool.php)
  
 **Purpose**
 

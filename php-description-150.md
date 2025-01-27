@@ -1,4 +1,4 @@
-### File: [app/help\root-usage-by-sura.php](https://github.com/andygbannister/qurantools/tree/main/app/help/root-usage-by-sura.php 
+### File: [app/help\root-usage-by-sura.php](https://github.com/andygbannister/qurantools/tree/main/app/help/root-usage-by-sura.php)
  
 **Root Usage by Sura Report**
 

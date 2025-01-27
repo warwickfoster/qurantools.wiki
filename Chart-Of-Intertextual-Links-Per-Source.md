@@ -1,4 +1,4 @@
-### File: [app/charts\chart_formulae_unique_to_sura.php](https://github.com/andygbannister/qurantools/tree/main/app/charts/chart_formulae_unique_to_sura.php 
+### File: [app/charts\chart_formulae_unique_to_sura.php](https://github.com/andygbannister/qurantools/tree/main/app/charts/chart_formulae_unique_to_sura.php)
  
 **Purpose**
 
