@@ -1,4 +1,4 @@
-### File: [app/ajax\ajax_intertextuality_list.php](https://github.com/andygbannister/qurantools/tree/main/app/ajax/ajax_intertextuality_list.php)
+### File: [app/ajax/ajax_intertextuality_list.php](https://github.com/andygbannister/qurantools/tree/main/app/ajax/ajax_intertextuality_list.php)
  
 **Purpose**
 

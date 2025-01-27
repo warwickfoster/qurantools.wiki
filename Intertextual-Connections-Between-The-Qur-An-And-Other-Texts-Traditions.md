@@ -1,4 +1,4 @@
-### File: [app/help\browsing-the-sura-list.php](https://github.com/andygbannister/qurantools/tree/main/app/help/browsing-the-sura-list.php)
+### File: [app/help/browsing-the-sura-list.php](https://github.com/andygbannister/qurantools/tree/main/app/help/browsing-the-sura-list.php)
  
 **Browsing the Sura List in Qur'an Tools**
 

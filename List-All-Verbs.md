@@ -1,4 +1,4 @@
-### File: [app/help\formulaic-analysis.php](https://github.com/andygbannister/qurantools/tree/main/app/help/formulaic-analysis.php)
+### File: [app/help/formulaic-analysis.php](https://github.com/andygbannister/qurantools/tree/main/app/help/formulaic-analysis.php)
  
 **Formulaic Density in the Qur'an**
 

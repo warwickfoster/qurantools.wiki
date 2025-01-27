@@ -1,4 +1,4 @@
-### File: [app/auth\logout.php](https://github.com/andygbannister/qurantools/tree/main/app/auth/logout.php)
+### File: [app/auth/logout.php](https://github.com/andygbannister/qurantools/tree/main/app/auth/logout.php)
  
 **Purpose**
 

@@ -1,4 +1,4 @@
-### File: [app/help\performing-a-basic-search.php](https://github.com/andygbannister/qurantools/tree/main/app/help/performing-a-basic-search.php)
+### File: [app/help/performing-a-basic-search.php](https://github.com/andygbannister/qurantools/tree/main/app/help/performing-a-basic-search.php)
  
 This text provides an overview of Qur'an Tools' search functionalities, including searching for Arabic roots, English words, and multiple items in the same verse. The text also includes tips and examples for using the search functions.
 

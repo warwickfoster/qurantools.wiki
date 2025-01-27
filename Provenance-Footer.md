@@ -1,4 +1,4 @@
-### File: [app/help\sura-length-by-words-chart.php](https://github.com/andygbannister/qurantools/tree/main/app/help/sura-length-by-words-chart.php)
+### File: [app/help/sura-length-by-words-chart.php](https://github.com/andygbannister/qurantools/tree/main/app/help/sura-length-by-words-chart.php)
  
 **Sura Length by Words Chart**
 

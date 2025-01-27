@@ -1,4 +1,4 @@
-### File: [app/help\interlinear-mode.php](https://github.com/andygbannister/qurantools/tree/main/app/help/interlinear-mode.php)
+### File: [app/help/interlinear-mode.php](https://github.com/andygbannister/qurantools/tree/main/app/help/interlinear-mode.php)
  
 **Interlinear Mode**
 

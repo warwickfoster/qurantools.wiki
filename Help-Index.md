@@ -1,4 +1,4 @@
-### File: [app/help\analyse-root-position.php](https://github.com/andygbannister/qurantools/tree/main/app/help/analyse-root-position.php)
+### File: [app/help/analyse-root-position.php](https://github.com/andygbannister/qurantools/tree/main/app/help/analyse-root-position.php)
  
 **Description of the "Analyse Root Position in Verse" Tool**
 

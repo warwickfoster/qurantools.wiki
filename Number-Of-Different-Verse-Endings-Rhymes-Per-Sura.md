@@ -1,4 +1,4 @@
-### File: [app/help\list-all-verbs.php](https://github.com/andygbannister/qurantools/tree/main/app/help/list-all-verbs.php)
+### File: [app/help/list-all-verbs.php](https://github.com/andygbannister/qurantools/tree/main/app/help/list-all-verbs.php)
  
 **List All Verbs in Qur’an Tools**
 

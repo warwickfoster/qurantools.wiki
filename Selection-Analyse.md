@@ -1,4 +1,4 @@
-### File: [app/help\the-foreign-vocabulary-of-the-qur-an.php](https://github.com/andygbannister/qurantools/tree/main/app/help/the-foreign-vocabulary-of-the-qur-an.php)
+### File: [app/help/the-foreign-vocabulary-of-the-qur-an.php](https://github.com/andygbannister/qurantools/tree/main/app/help/the-foreign-vocabulary-of-the-qur-an.php)
  
 **Title** The Foreign Vocabulary of the Qur’an
 

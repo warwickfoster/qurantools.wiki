@@ -1,4 +1,4 @@
-### File: [app/help\chart-of-verses-with-intertextual-connections.php](https://github.com/andygbannister/qurantools/tree/main/app/help/chart-of-verses-with-intertextual-connections.php)
+### File: [app/help/chart-of-verses-with-intertextual-connections.php](https://github.com/andygbannister/qurantools/tree/main/app/help/chart-of-verses-with-intertextual-connections.php)
  
 **Chart of Verses with Intertextual Connections**
 

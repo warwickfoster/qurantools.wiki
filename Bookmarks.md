@@ -1,4 +1,4 @@
-### File: [app/admin\translation_word_tag_stats.php](https://github.com/andygbannister/qurantools/tree/main/app/admin/translation_word_tag_stats.php)
+### File: [app/admin/translation_word_tag_stats.php](https://github.com/andygbannister/qurantools/tree/main/app/admin/translation_word_tag_stats.php)
  
 **Purpose**
 

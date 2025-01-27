@@ -1,4 +1,4 @@
-### File: [app/charts\chart_loanwords_per_sura.php](https://github.com/andygbannister/qurantools/tree/main/app/charts/chart_loanwords_per_sura.php)
+### File: [app/charts/chart_loanwords_per_sura.php](https://github.com/andygbannister/qurantools/tree/main/app/charts/chart_loanwords_per_sura.php)
  
 **Purpose**
 

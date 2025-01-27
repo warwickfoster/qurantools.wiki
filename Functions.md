@@ -1,4 +1,4 @@
-### File: [app/formulae\list_formulae.php](https://github.com/andygbannister/qurantools/tree/main/app/formulae/list_formulae.php)
+### File: [app/formulae/list_formulae.php](https://github.com/andygbannister/qurantools/tree/main/app/formulae/list_formulae.php)
  
 **Purpose**
 

@@ -1,4 +1,4 @@
-### File: [app/charts\chart_rhyme_number_of_patterns.php](https://github.com/andygbannister/qurantools/tree/main/app/charts/chart_rhyme_number_of_patterns.php)
+### File: [app/charts/chart_rhyme_number_of_patterns.php](https://github.com/andygbannister/qurantools/tree/main/app/charts/chart_rhyme_number_of_patterns.php)
  
 **Purpose**
 

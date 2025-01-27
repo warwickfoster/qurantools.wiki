@@ -1,4 +1,4 @@
-### File: [app/help\help-index.php](https://github.com/andygbannister/qurantools/tree/main/app/help/help-index.php)
+### File: [app/help/help-index.php](https://github.com/andygbannister/qurantools/tree/main/app/help/help-index.php)
  
 **Description**
 
