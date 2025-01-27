@@ -1,4 +1,4 @@
-### File: [app/word_associations.php ]https://github.com/andygbannister/qurantools/tree/main/app/word_associations.php 
+### File: [app/word_associations.php](https://github.com/andygbannister/qurantools/tree/main/app/word_associations.php 
  
 **Purpose**
 

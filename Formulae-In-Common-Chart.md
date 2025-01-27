@@ -1,4 +1,4 @@
-### File: [app/counts\count_proper_nouns.php ]https://github.com/andygbannister/qurantools/tree/main/app/counts/count_proper_nouns.php 
+### File: [app/counts\count_proper_nouns.php](https://github.com/andygbannister/qurantools/tree/main/app/counts/count_proper_nouns.php 
  
 **Purpose**
 

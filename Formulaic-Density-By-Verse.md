@@ -1,4 +1,4 @@
-### File: [app/counts\count_verbs.php ]https://github.com/andygbannister/qurantools/tree/main/app/counts/count_verbs.php 
+### File: [app/counts\count_verbs.php](https://github.com/andygbannister/qurantools/tree/main/app/counts/count_verbs.php 
  
 **Purpose**
 

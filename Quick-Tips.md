@@ -1,4 +1,4 @@
-### File: [app/help\sura-length-chart.php ]https://github.com/andygbannister/qurantools/tree/main/app/help/sura-length-chart.php 
+### File: [app/help\sura-length-chart.php](https://github.com/andygbannister/qurantools/tree/main/app/help/sura-length-chart.php 
  
 The provided text describes how to use a Sura Length Chart within a website. Here is a summary of the key points:
 

@@ -1,4 +1,4 @@
-### File: [app/dictionary.php ]https://github.com/andygbannister/qurantools/tree/main/app/dictionary.php 
+### File: [app/dictionary.php](https://github.com/andygbannister/qurantools/tree/main/app/dictionary.php 
 
 **Purpose**
 

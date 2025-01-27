@@ -1,4 +1,4 @@
-### File: [app/charts\chart_lemmata.php ]https://github.com/andygbannister/qurantools/tree/main/app/charts/chart_lemmata.php 
+### File: [app/charts\chart_lemmata.php](https://github.com/andygbannister/qurantools/tree/main/app/charts/chart_lemmata.php 
  
 **Purpose**
 

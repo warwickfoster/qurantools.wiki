@@ -1,4 +1,4 @@
-### File: [app/intertextuality\intertextual_viewer.php ]https://github.com/andygbannister/qurantools/tree/main/app/intertextuality/intertextual_viewer.php 
+### File: [app/intertextuality\intertextual_viewer.php](https://github.com/andygbannister/qurantools/tree/main/app/intertextuality/intertextual_viewer.php 
  
 **Purpose**
 

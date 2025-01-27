@@ -1,4 +1,4 @@
-### File: [app/help\sura-verse-length-characteristics-chart.php ]https://github.com/andygbannister/qurantools/tree/main/app/help/sura-verse-length-characteristics-chart.php 
+### File: [app/help\sura-verse-length-characteristics-chart.php](https://github.com/andygbannister/qurantools/tree/main/app/help/sura-verse-length-characteristics-chart.php 
  
 **Sura Verse Length Characteristics Chart**
 

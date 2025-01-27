@@ -1,4 +1,4 @@
-### File: [app/ajax\ajax_update_preferences.php ]https://github.com/andygbannister/qurantools/tree/main/app/ajax/ajax_update_preferences.php 
+### File: [app/ajax\ajax_update_preferences.php](https://github.com/andygbannister/qurantools/tree/main/app/ajax/ajax_update_preferences.php 
  
 **Purpose**
 

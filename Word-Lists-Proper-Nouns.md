@@ -1,4 +1,4 @@
-### File: [app/licenses\license.php ]https://github.com/andygbannister/qurantools/tree/main/app/licenses/license.php 
+### File: [app/licenses\license.php](https://github.com/andygbannister/qurantools/tree/main/app/licenses/license.php 
  
 **GNU General Public License (GPL)**
 

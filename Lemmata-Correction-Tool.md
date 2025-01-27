@@ -1,4 +1,4 @@
-### File: [app/help\cross-referencing-formulas-in-a-selection-of-verses.php ]https://github.com/andygbannister/qurantools/tree/main/app/help/cross-referencing-formulas-in-a-selection-of-verses.php 
+### File: [app/help\cross-referencing-formulas-in-a-selection-of-verses.php](https://github.com/andygbannister/qurantools/tree/main/app/help/cross-referencing-formulas-in-a-selection-of-verses.php 
  
 **Cross Referencing Formulae in Verse Selection**
 

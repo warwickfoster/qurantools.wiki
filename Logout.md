@@ -1,4 +1,4 @@
-### File: [app/help\formulaic-density-summaries.php ]https://github.com/andygbannister/qurantools/tree/main/app/help/formulaic-density-summaries.php 
+### File: [app/help\formulaic-density-summaries.php](https://github.com/andygbannister/qurantools/tree/main/app/help/formulaic-density-summaries.php 
  
 **Help: Formulaic Density Summaries**
 

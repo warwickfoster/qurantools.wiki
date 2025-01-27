@@ -1,4 +1,4 @@
-### File: [app/help\number-of-formulae-used-per-sura-chart.php ]https://github.com/andygbannister/qurantools/tree/main/app/help/number-of-formulae-used-per-sura-chart.php 
+### File: [app/help\number-of-formulae-used-per-sura-chart.php](https://github.com/andygbannister/qurantools/tree/main/app/help/number-of-formulae-used-per-sura-chart.php 
  
 **Number of Formulae Used per Sura Chart**
 

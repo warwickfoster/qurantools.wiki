@@ -1,4 +1,4 @@
-### File: [app/charts\chart_formula_distribution.php ]https://github.com/andygbannister/qurantools/tree/main/app/charts/chart_formula_distribution.php 
+### File: [app/charts\chart_formula_distribution.php](https://github.com/andygbannister/qurantools/tree/main/app/charts/chart_formula_distribution.php 
  
 **Purpose**
 

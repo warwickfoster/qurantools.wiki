@@ -1,4 +1,4 @@
-### File: [app/database_error.php ]https://github.com/andygbannister/qurantools/tree/main/app/database_error.php 
+### File: [app/database_error.php](https://github.com/andygbannister/qurantools/tree/main/app/database_error.php 
  
 **Purpose**
 

@@ -1,4 +1,4 @@
-### File: [app/library/arabic.php ]https://github.com/andygbannister/qurantools/tree/main/app/library/arabic.php 
+### File: [app/library/arabic.php](https://github.com/andygbannister/qurantools/tree/main/app/library/arabic.php 
  
 **Purpose**
 

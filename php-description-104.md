@@ -1,4 +1,4 @@
-### File: [app/formulae\formulaic_density_by_sura.php ]https://github.com/andygbannister/qurantools/tree/main/app/formulae/formulaic_density_by_sura.php 
+### File: [app/formulae\formulaic_density_by_sura.php](https://github.com/andygbannister/qurantools/tree/main/app/formulae/formulaic_density_by_sura.php 
  
 **Purpose**
 

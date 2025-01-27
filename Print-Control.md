@@ -1,4 +1,4 @@
-### File: [app/help\sura-length-by-mean-verse-length.php ]https://github.com/andygbannister/qurantools/tree/main/app/help/sura-length-by-mean-verse-length.php 
+### File: [app/help\sura-length-by-mean-verse-length.php](https://github.com/andygbannister/qurantools/tree/main/app/help/sura-length-by-mean-verse-length.php 
  
 **Sura Length by Mean Verse Length**
 

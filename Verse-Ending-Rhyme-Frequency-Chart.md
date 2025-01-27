@@ -1,4 +1,4 @@
-### File: [app/library/sura_picker.php ]https://github.com/andygbannister/qurantools/tree/main/app/library/sura_picker.php 
+### File: [app/library/sura_picker.php](https://github.com/andygbannister/qurantools/tree/main/app/library/sura_picker.php 
  
 **Purpose**
 

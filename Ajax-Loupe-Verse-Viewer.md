@@ -1,4 +1,4 @@
-### File: [app/exhaustive_root_references.php ]https://github.com/andygbannister/qurantools/tree/main/app/exhaustive_root_references.php 
+### File: [app/exhaustive_root_references.php](https://github.com/andygbannister/qurantools/tree/main/app/exhaustive_root_references.php 
  
 **Purpose**
 

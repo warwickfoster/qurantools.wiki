@@ -1,4 +1,4 @@
-### File: [app/library/quick_tips.php ]https://github.com/andygbannister/qurantools/tree/main/app/library/quick_tips.php 
+### File: [app/library/quick_tips.php](https://github.com/andygbannister/qurantools/tree/main/app/library/quick_tips.php 
  
 **User Quick Tips Functions**
 

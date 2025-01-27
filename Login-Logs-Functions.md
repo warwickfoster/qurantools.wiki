@@ -1,4 +1,4 @@
-### File: [app/help\formulaic-density-by-verse.php ]https://github.com/andygbannister/qurantools/tree/main/app/help/formulaic-density-by-verse.php 
+### File: [app/help\formulaic-density-by-verse.php](https://github.com/andygbannister/qurantools/tree/main/app/help/formulaic-density-by-verse.php 
  
 **Help: Formulaic Density by Verse**
 

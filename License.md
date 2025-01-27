@@ -1,4 +1,4 @@
-### File: [app/help\examine-root.php ]https://github.com/andygbannister/qurantools/tree/main/app/help/examine-root.php 
+### File: [app/help\examine-root.php](https://github.com/andygbannister/qurantools/tree/main/app/help/examine-root.php 
  
 **Examine Root Tool in Qur'an Tools**
 

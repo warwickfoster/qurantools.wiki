@@ -1,4 +1,4 @@
-### File: [app/help\exhaustive-list-of-references-for-root-or-lemma.php ]https://github.com/andygbannister/qurantools/tree/main/app/help/exhaustive-list-of-references-for-root-or-lemma.php 
+### File: [app/help\exhaustive-list-of-references-for-root-or-lemma.php](https://github.com/andygbannister/qurantools/tree/main/app/help/exhaustive-list-of-references-for-root-or-lemma.php 
  
 **Exhaustive List of References for Root or Lemma**
 

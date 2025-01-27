@@ -1,4 +1,4 @@
-### File: [app/help\listing-and-cross-referencing-formulae-in-suras.php ]https://github.com/andygbannister/qurantools/tree/main/app/help/listing-and-cross-referencing-formulae-in-suras.php 
+### File: [app/help\listing-and-cross-referencing-formulae-in-suras.php](https://github.com/andygbannister/qurantools/tree/main/app/help/listing-and-cross-referencing-formulae-in-suras.php 
  
 **Cross Referencing Formulae in Suras**
 
