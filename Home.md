@@ -59,19 +59,19 @@ The following is a AI back translation of the data in the sotrage lay compiled b
 # Code Description
 
 ## Administration
- - [app\admin\customer_statistics.php](php-description-027) - The page provides a dashboard for administrators to analyze customer activity and statistics.
- - [app\admin\failed_searches.php](php-description-028) - The PHP file displays a list of failed search records along with various user information.
- - [app\admin\lemmata_correction_tool.php](php-description-029) - The PHP page is a lemma correction tool used to review and edit lemma translations in a database. It allows users to filter, search, and make changes to lemma entries, including correcting translations, adding alternative translations, and marking them as fixed.
- - [app\admin\login_logs.php](php-description-030) - The PHP file is a page that displays a list of user login records along with additional information such as user name, IP address, and administrator status. It also provides options to view the data in chart form.
- - [app\admin\page_usage_statistics.php](php-description-031) - The PHP file generates a page usage statistics report. It includes the following features:
- - [app\admin\parsing_tagger.php](php-description-032) - The parsing tagger tool is designed to facilitate the creation and management of parsing data for the Quran. It allows users to easily tag suras and perform various operations related to parsing.
- - [app\admin\translation_word_tag_stats.php](php-description-033) - The PHP file generates a report on translation tagging statistics for each translation in the Quran database.
- - [app\admin\user_detail.php](php-description-034) - The PHP file displays the content of a user detail page. It includes tabs for displaying bookmarks and tags created by the user.
- - [app\admin\user_management.php](php-description-035) - The PHP file is to provide a user management system that allows administrators to view, edit, and delete user accounts.
- - [app\admin\verse_search_logs.php](php-description-036) - The PHP file is a web page that displays a table of log entries related to verses and searches. The page allows users to filter and navigate the logs based on various criteria.
- - [app\admin\word_correction_logs.php](php-description-037) - The PHP file displays a list of word corrections made in a database. The script allows users to filter the list by different criteria, such as the status of the corrections (not yet approved, approved but not applied, or applied) and search for specific words.
- - [app\admin\word_correction_tool.php](php-description-038) - The PHP file is to improve the accuracy and quality of Quranic translations by allowing users to report and correct errors.
- - [app\ajax\ajax_pdf_load.php](php-description-048) - The PHP file displays a PDF page from a specific resource, along with navigation controls for paging through the pages.
+ - [app\admin\customer_statistics.php](Arabic-Letters-Transliterations-And-Encodings) - The page provides a dashboard for administrators to analyze customer activity and statistics.
+ - [app\admin\failed_searches.php](Auth) - The PHP file displays a list of failed search records along with various user information.
+ - [app\admin\lemmata_correction_tool.php](Auth-Functions) - The PHP page is a lemma correction tool used to review and edit lemma translations in a database. It allows users to filter, search, and make changes to lemma entries, including correcting translations, adding alternative translations, and marking them as fixed.
+ - [app\admin\login_logs.php](Average-Word-Length-Per-Sura-Chart) - The PHP file is a page that displays a list of user login records along with additional information such as user name, IP address, and administrator status. It also provides options to view the data in chart form.
+ - [app\admin\page_usage_statistics.php](Back-To-Top-Button) - The PHP file generates a page usage statistics report. It includes the following features:
+ - [app\admin\parsing_tagger.php](Bookmark-Manager) - The parsing tagger tool is designed to facilitate the creation and management of parsing data for the Quran. It allows users to easily tag suras and perform various operations related to parsing.
+ - [app\admin\translation_word_tag_stats.php](Bookmarks) - The PHP file generates a report on translation tagging statistics for each translation in the Quran database.
+ - [app\admin\user_detail.php](Bookmarks-Manager) - The PHP file displays the content of a user detail page. It includes tabs for displaying bookmarks and tags created by the user.
+ - [app\admin\user_management.php](Browse-Root-Usage) - The PHP file is to provide a user management system that allows administrators to view, edit, and delete user accounts.
+ - [app\admin\verse_search_logs.php](Browse-Sura) - The PHP file is a web page that displays a table of log entries related to verses and searches. The page allows users to filter and navigate the logs based on various criteria.
+ - [app\admin\word_correction_logs.php](Browse-Intertextual-Connections) - The PHP file displays a list of word corrections made in a database. The script allows users to filter the list by different criteria, such as the status of the corrections (not yet approved, approved but not applied, or applied) and search for specific words.
+ - [app\admin\word_correction_tool.php](Browsing-The-Sura-List) - The PHP file is to improve the accuracy and quality of Quranic translations by allowing users to report and correct errors.
+ - [app\ajax\ajax_pdf_load.php](Chart-Intertextual-Connections) - The PHP file displays a PDF page from a specific resource, along with navigation controls for paging through the pages.
 
 ## Authentication
 
