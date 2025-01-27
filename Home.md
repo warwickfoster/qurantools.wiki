@@ -2,15 +2,15 @@
 The following is a AI back translation of the data in the sotrage lay compiled by ChatGpt and manual efforts. It needs to be reviewed and updated for accuracy. 
 
 # [Solution Architecture](Solution-Architecture)
-   * [Overview](Solution-Architecture#overview)
-   * [Functional Requirements](Solution-Architecture#functional-requirements)
-   * [Non Functional Requirements](Solution-Architecture#non-functional-requirements)
-   * [User Stories](Solution-Architecture#user-stories)
-   * [User Description](Solution-Architecture#user-description)
-   * [C1 Context Diagram](Solution-Architecture#c1-context-diagram)
-- [Appendix ](Solution-Architecture#appendix)
-   * [Book Summary](Solution-Architecture#book-summary)
-   * [Book Analysis for technical content](Solution-Architecture#book-analysis-for-technical-content)
+   * [Overview](Solution-Architecture# overview)
+   * [Functional Requirements](Solution-Architecture# functional-requirements)
+   * [Non Functional Requirements](Solution-Architecture# non-functional-requirements)
+   * [User Stories](Solution-Architecture# user-stories)
+   * [User Description](Solution-Architecture# user-description)
+   * [C1 Context Diagram](Solution-Architecture# c1-context-diagram)
+- [Appendix ](Solution-Architecture# appendix)
+   * [Book Summary](Solution-Architecture# book-summary)
+   * [Book Analysis for technical content](Solution-Architecture# book-analysis-for-technical-content)
 
 # Data Dictionary
 The following is a AI back translation of the data in the sotrage lay compiled by ChatGpt and manual efforts. It needs to be reviewed and updated for accuracy. 
@@ -56,9 +56,9 @@ The following is a AI back translation of the data in the sotrage lay compiled b
   - [**Table tagged-verses**](Table-Tagged-Verses) - The tagged-verses table tracks associations between user-defined tags and specific Qur'anic verses. It supports custom annotations and thematic exploration of the text.
   - [**Table tags**](Table-Tags) - The tags table enables users to categorize and label verses or content, storing tag names, colors, and related metadata. This functionality facilitates personalized organization and retrieval of content.
 
-#Code Description
+# Code Description
 
-##Administration
+## Administration
  - [app\admin\customer_statistics.php](php-description-027) - The page provides a dashboard for administrators to analyze customer activity and statistics.
  - [app\admin\failed_searches.php](php-description-028) - The PHP file displays a list of failed search records along with various user information.
  - [app\admin\lemmata_correction_tool.php](php-description-029) - The PHP page is a lemma correction tool used to review and edit lemma translations in a database. It allows users to filter, search, and make changes to lemma entries, including correcting translations, adding alternative translations, and marking them as fixed.
@@ -73,27 +73,27 @@ The following is a AI back translation of the data in the sotrage lay compiled b
  - [app\admin\word_correction_tool.php](php-description-038) - The PHP file is to improve the accuracy and quality of Quranic translations by allowing users to report and correct errors.
  - [app\ajax\ajax_pdf_load.php](php-description-048) - The PHP file displays a PDF page from a specific resource, along with navigation controls for paging through the pages.
 
-##Authentication
+## Authentication
 
-###**Is Not Imported**
+### **Is Not Imported**
  - [app\auth\login.php](php-description-059) - The PHP file is the PHP file for a login page in a Qur'an Tools application. It handles user authentication and provides various functionalities based on the session variables set in the `/auth/auth.php` file.
  - [app\auth\logout.php](php-description-060) - The PHP file handles the user logout process for the Qur'an Tools website.
  - [app\auth\password_reset.php](php-description-061) - The PHP file handles the password reset process for a website. It allows users to reset their passwords by entering a valid reset code.
  - [app\auth\register.php](php-description-062) - The PHP file is for a web page that allows users to register for a new account.
  - [app\auth\request_password_reset.php](php-description-063) - The code is a PHP file allows users to request a password reset for their account.
 
-###**Is Imported**
+### **Is Imported**
  - [app\auth\auth.php](php-description-057) - **IsImported** The PHP file is designed to ensure that users are logged in before they can access certain pages on a website. It performs the following steps:
  - [app\auth\auth_functions.php](php-description-058) - **IsImported** The PHP file implements a user authentication and authorization system using PHP sessions and cookies. It includes functions for logging in, logging out, and handling user authentication.
 
-##Content Browsing
+## Content Browsing
 
  - [app\verse_browser.php](php-description-024) - The verse browser displays the results of a search query, allowing users to navigate and view individual verses.
  - [app\ajax\ajax_intertextuality_list.php](php-description-045) - The PHP file generates an HTML page that displays a list of intertextual connections for a given reference.
  - [app\ajax\ajax_loupe_verse_viewer.php](php-description-047) - The PHP file is a JavaScript and PHP file is used to highlight Arabic words in a Quranic text based on user preferences.
  - [app\intertextuality\intertextual_viewer.php](php-description-171) - The PHP file is a web page that displays information about a source and its intertextual links.
 
-##Core Functionality
+## Core Functionality
 
  - [php_base_page.php](php-description-002) - The purpose of The PHP file is to provide a template for web pages that require user authentication and have a standard structure. It includes all the necessary components for a basic website layout.
  - [app\examine_root.php](php-description-012) - The PHP file generates a detailed page for examining the occurrences of a root word in the Quran.
@@ -103,7 +103,7 @@ The following is a AI back translation of the data in the sotrage lay compiled b
  - [app\maintenance.php](php-description-016) - The PHP file displays a maintenance page for a web application called Qur'an Tools (QT).
  - [app\preferences.php](php-description-017) - The PHP file appears to be a PHP file displays a user interface for managing user preferences in an application.
 
-##Data Analysis
+## Data Analysis
 
  - [app\selection_analyse.php](php-description-019) - The PHP file generates a table displaying root statistics for a given range of verses.
  - [app\selection_counts.php](php-description-020) - The PHP file displays a table and chart based on the selection of a single letter or all letters in the Quran. The table shows the occurrences of each letter in Meccan and Medina suras, along with the grand total. The chart visualizes the distribution of letter occurrences.
@@ -126,11 +126,11 @@ The following is a AI back translation of the data in the sotrage lay compiled b
  - [app\formulae\sura_formulae_analyse.php](php-description-109) - The PHP file generates a table that displays information about formulae in the Quran, based on the input. The script takes various parameters, including the sura number, formula criteria, and an indicator for whether to show formulae in common between two suras.
  - [app\rhyme\rhyme_counts_per_sura.php](php-description-203) - The PHP file generates a table displaying the number of different verse ending (rhyme) patterns per sura in the Quran.
 
-##Data Export
+## Data Export
 
  - [app\formulae\export_full_gloss_list.php](php-description-103) - The PHP file is designed to generate SQL statements for updating the `FORMULA FULL GLOSS` column in the `FORMULA-LIST` table. The script extracts distinct formulas and their full gloss definitions from the table and creates SQL statements to update the `FORMULA FULL GLOSS` column with the corresponding values.
 
-##Data Management
+## Data Management
 
  - [app\browse_root_usage.php](php-description-006) - The PHP file generates an HTML table that displays statistics related to the use of root words in the Quran. The table includes data for all suras, as well as for suras categorized as Meccan or Medinan. The table also shows the number of unique root words used, the percentage of unique root words, and the number of hapax root words (root words used only once).
  - [app\browse_sura.php](php-description-007) - The PHP file generates a table of data on the number of suras, verses, words, formulae, and their distribution between Mecca and Medina.
@@ -143,7 +143,7 @@ The following is a AI back translation of the data in the sotrage lay compiled b
  - [app\formulae\edit_formula_full_gloss.php](php-description-102) - The PHP file is a web page that allows administrators to edit the full gloss of a formula in a database.
  - [app\intertextuality\intertextual_browser.php](php-description-170) - The PHP file implements a page navigation system and data display for an intertextual browser. Let's break down the functionality:
 
-##Data Visualization
+## Data Visualization
 
  - [app\ajax\ajax_individual_letter_chart.php](php-description-042) - The primary PHP file is to:
  - [app\charts\chart_average_word_length.php](php-description-064) - The chart displays the average word length for each sura in the Quran.
@@ -175,24 +175,24 @@ The following is a AI back translation of the data in the sotrage lay compiled b
  - [app\charts\chart_verse_lengths.php](php-description-090) - The PHP file generates a chart of verse lengths for a specific sura in the Quran. It uses the FusionCharts library to create a column chart that displays the number of words in each verse.
  - [app\charts\provenance_footer.php](php-description-091) - The PHP file is responsible for generating a legend that indicates the origin of sura data in a provenance diagram.
 
-##Error Handling
+## Error Handling
 
  - [app\404.php](php-description-003) - The is a PHP file for a customized 404 error page for a Qur'an Tools website.
  - [app\config_error.php](php-description-008) - The PHP file is the structure of a custom 404 error page for a Qur&rsquo;an Tools website.
  - [app\database_error.php](php-description-009) - The PHP file is a database error page for a website called Qur&rsquo;an Tools. It displays an error message and provides contact information for the support team.
 
-##Informational Pages
+## Informational Pages
 
  - [app\about.php](php-description-004) - The PHP file is to provide users with information about the Qur'an Tools project, its methodology, and its data sources.
  - [app\ajax\ajax_home_page_commands_help_tips.php](php-description-041)
 
-##Legal
+## Legal
 
  - [app\licenses\license.php](php-description-201)
  - [app\licenses\terms.php](php-description-202) - The PHP file is a Terms of Use page for a web application called "Qur'an Tools" (QT).
 
-##Library
-###**Is Not Imported**
+## Library
+### **Is Not Imported**
  - [app\library\admin\customer_statistics.php](php-description-197) - To provide a mechanism for retrieving customer activity and login statistics over different time periods.
  - [app\library\back_to_top_button.php](php-description-173) - The PHP function and file aim to implement a "back to top" button on a webpage.
  - [app\library\menu_minimum.php](php-description-186) - **Menu Structure**
@@ -201,7 +201,7 @@ The following is a AI back translation of the data in the sotrage lay compiled b
  - [app\library\sura_picker.php](php-description-192) - The PHP file generates a HTML table that displays a list of 114 sura numbers. Each sura number is a clickable element that triggers a JavaScript function called `click_sura_number()` when clicked.
  - [app\library\database\login_logs_functions.php](php-description-199) - Functions for Database Calls to the LOGIN-LOGS Table
  
-###Is Imported
+### Is Imported
  - [app\library\flash.php](php-description-177) - **IsImported** The PHP file is responsible for displaying flash messages on a web page. Flash messages are used to communicate temporary notifications or alerts to users.
  - [app\library\standard_header.php](php-description-191) - **IsImported** The PHP file defines the HTML elements that should be included in the `<head>` section of most pages on a website.
  - [app\library\gtm_body.php](php-description-181) - **IsImported** The PHP file is a PHP conditional statement that checks if the user is logged in and then includes Google Tag Manager (GTM) code if they are. Here's a breakdown of the code:
@@ -225,13 +225,13 @@ The following is a AI back translation of the data in the sotrage lay compiled b
  - [app\library\admin\statistics.php](php-description-198) - **IsImported** The `Statistics` abstract class provides a framework for generating statistical reports. It defines common properties and methods used by concrete statistics classes, such as `CustomerStatistics` and `UserStatistics`.
  - [app\library\database\user_functions.php](php-description-200) - **IsImported** The PHP file provides a collection of functions for managing user data in a database. The functions allow users to create, update, and retrieve user information, as well as handle login attempts and account locking.
 
-##Reference
+## Reference
 
  - [app\dictionary\jeffery.php](php-description-099) - The code is a PHP file displays a PDF dictionary of the Qur'an by Arthur Jeffery. It allows users to navigate through the dictionary pages using the arrow keys or by clicking on page numbers.
  - [app\dictionary\lane.php](php-description-100) - The code appears to be part of a web application that displays a PDF dictionary. It handles user input through arrow keys and provides an option to open the PDF in a new window.
  - [app\dictionary\penrice.php](php-description-101) - The PHP file displays a PDF dictionary page for the Penrice lexicon. It allows users to navigate through the pages using the arrow keys, escape key, and a page navigation function.
 
-##User Interaction
+## User Interaction
 
  - [app\bookmark_manager.php](php-description-005) - The PHP file displays a list of bookmarks for a user and allows them to rename or delete them.
  - [app\easy_search.php](php-description-011) - The PHP file presents a Qur'an search tool that allows users to search for verses based on different criteria.
@@ -248,7 +248,7 @@ The following is a AI back translation of the data in the sotrage lay compiled b
  - [app\ajax\ajax_tag_toolbox.php](php-description-055) - The PHP file allows users to apply tags to a specific verse.
  - [app\ajax\ajax_update_preferences.php](php-description-056) - The PHP file is designed to handle user preference changes for a web application. It receives user input via POST request and updates the corresponding preferences in the database.
 
-##Help
+## Help
 
  - [app\help\advanced-searching.php](php-description-110)
  - [app\help\analyse-root-position.php](php-description-112)
