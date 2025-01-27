@@ -1,4 +1,4 @@
-## [app\browse_sura.php](app/browse_sura.php)
+## [app/browse_sura.php](app/browse_sura.php)
 
 This PHP file appears to be part of a web application for conducting searches on the Quran's text. It's responsible for generating a dynamic search form which users can use to construct their queries.
 
@@ -13,7 +13,7 @@ Here's a breakdown of its main functionality:
 
 Overall, this PHP file is a significant part of the Quran Tools project, providing an interface for users to conduct customized searches on the Quran's text.
 
-## [app\browse_sura.php](app\browse_sura.php)
+## [app/browse_sura.php](app/browse_sura.php)
 
 The PHP file provided in the context is primarily responsible for displaying a list of chapters (Suras) from the Qur'an in a tabular format. This is part of the Quran Tools project that aims to provide users with detailed insights into the Qur'an's structure, composition, and message.
 

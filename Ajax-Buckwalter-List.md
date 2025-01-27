@@ -1,4 +1,4 @@
-### Filename: C:\dev\qurantools\qurantools-main\app\bookmark_manager.php 
+### File: [app/bookmark_manager.php ]https://github.com/andygbannister/qurantools/tree/main/app/bookmark_manager.php 
  
 **Purpose**
 
@@ -31,7 +31,7 @@ echo "<form action='bookmark_manager.php?R=" . $_GET["R"] . "' ID=formGETKEY met
 echo "</form>";
 
 // Code for deleting a bookmark
-echo "<a href='#' onclick=\"delete_single_bookmark('" . htmlspecialchars(addslashes($ROW["Name"]), ENT_QUOTES) . "', '" . htmlentities($ROW["Timestamp"]) . "');\"><img src='images/delete.gif' title='Delete this bookmark'></a>";
+echo "<a href='#' onclick=/"delete_single_bookmark('" . htmlspecialchars(addslashes($ROW["Name"]), ENT_QUOTES) . "', '" . htmlentities($ROW["Timestamp"]) . "');/"><img src='images/delete.gif' title='Delete this bookmark'></a>";
 ```
 
 **Usage**

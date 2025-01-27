@@ -1,4 +1,4 @@
-### Filename: C:\dev\qurantools\qurantools-main\app\help\formulaic-density-by-sura-chart.php 
+### File: [app/help\formulaic-density-by-sura-chart.php ]https://github.com/andygbannister/qurantools/tree/main/app/help/formulaic-density-by-sura-chart.php 
  
 **Formulaic Density by Sura Chart**
 

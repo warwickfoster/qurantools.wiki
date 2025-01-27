@@ -1,4 +1,4 @@
-### Filename: C:\dev\qurantools\qurantools-main\app\help\average-word-length-per-sura-chart.php 
+### File: [app/help\average-word-length-per-sura-chart.php ]https://github.com/andygbannister/qurantools/tree/main/app/help/average-word-length-per-sura-chart.php 
  
 **Purpose**
 

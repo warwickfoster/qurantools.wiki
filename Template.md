@@ -1,4 +1,4 @@
-### Filename: C:\dev\qurantools\qurantools-main\app\library\config.php 
+### File: [app/library/config.php ]https://github.com/andygbannister/qurantools/tree/main/app/library/config.php 
  
 **Purpose**
 

@@ -1,4 +1,4 @@
-### Filename: C:\dev\qurantools\qurantools-main\app\help\an-oral-formulaic-study-of-the-quran.php 
+### File: [app/help\an-oral-formulaic-study-of-the-quran.php ]https://github.com/andygbannister/qurantools/tree/main/app/help/an-oral-formulaic-study-of-the-quran.php 
  
 **An Oral-Formulaic Study of the Qur’an**
 

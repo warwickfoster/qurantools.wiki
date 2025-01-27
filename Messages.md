@@ -1,4 +1,4 @@
-### Filename: C:\dev\qurantools\qurantools-main\app\help\list-all-foreign-words.php 
+### File: [app/help\list-all-foreign-words.php ]https://github.com/andygbannister/qurantools/tree/main/app/help/list-all-foreign-words.php 
  
 **List All Loanwords in the Qur'an**
 

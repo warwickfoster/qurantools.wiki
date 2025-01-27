@@ -1,4 +1,4 @@
-### Filename: C:\dev\qurantools\qurantools-main\app\licenses\terms.php 
+### File: [app/licenses\terms.php ]https://github.com/andygbannister/qurantools/tree/main/app/licenses/terms.php 
  
 **Purpose**
 

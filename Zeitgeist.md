@@ -1,4 +1,4 @@
-### Filename: C:\dev\qurantools\qurantools-main\app\rhyme\rhyme_counts_per_sura.php 
+### File: [app/rhyme\rhyme_counts_per_sura.php ]https://github.com/andygbannister/qurantools/tree/main/app/rhyme/rhyme_counts_per_sura.php 
  
 **Purpose**
 

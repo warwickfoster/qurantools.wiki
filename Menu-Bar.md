@@ -1,4 +1,4 @@
-### Filename: C:\dev\qurantools\qurantools-main\app\help\intertextual-connections-between-the-qur-an-and-other-texts-traditions.php 
+### File: [app/help\intertextual-connections-between-the-qur-an-and-other-texts-traditions.php ]https://github.com/andygbannister/qurantools/tree/main/app/help/intertextual-connections-between-the-qur-an-and-other-texts-traditions.php 
  
 **Intertextual Connections Between the Qur’an and Other Texts/Traditions**
 

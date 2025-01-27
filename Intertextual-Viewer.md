@@ -1,4 +1,4 @@
-### Filename: C:\dev\qurantools\qurantools-main\app\help\browse-intertextual-connections.php 
+### File: [app/help\browse-intertextual-connections.php ]https://github.com/andygbannister/qurantools/tree/main/app/help/browse-intertextual-connections.php 
  
 **Purpose**
 

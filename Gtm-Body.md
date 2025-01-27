@@ -1,4 +1,4 @@
-### Filename: C:\dev\qurantools\qurantools-main\app\formulae\sura_formulae_analyse.php 
+### File: [app/formulae\sura_formulae_analyse.php ]https://github.com/andygbannister/qurantools/tree/main/app/formulae/sura_formulae_analyse.php 
  
 **Purpose**
 

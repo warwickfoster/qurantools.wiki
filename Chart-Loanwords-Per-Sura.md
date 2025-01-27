@@ -1,4 +1,4 @@
-### Filename: C:\dev\qurantools\qurantools-main\app\ajax\ajax_tag_hover.php 
+### File: [app/ajax\ajax_tag_hover.php ]https://github.com/andygbannister/qurantools/tree/main/app/ajax/ajax_tag_hover.php 
  
 **Purpose**
 
@@ -9,7 +9,7 @@ The PHP code snippet you provided is designed to generate two buttons for a user
 **Button 1**
 
 * **Purpose** This button directs the user to a page that displays all verses with a specific tag.
-* **URL** `verse_browser.php?S=TAG:" . urlencode("\"" . $tag_name . "\"")`
+* **URL** `verse_browser.php?S=TAG:" . urlencode("/"" . $tag_name . "/"")`
 * **Button Text** "Find All Verses With This Tag"
 
 **Button 2**

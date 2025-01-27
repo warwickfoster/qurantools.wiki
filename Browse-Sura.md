@@ -1,4 +1,4 @@
-### Filename: C:\dev\qurantools\qurantools-main\app\admin\verse_search_logs.php 
+### File: [app/admin\verse_search_logs.php ]https://github.com/andygbannister/qurantools/tree/main/app/admin/verse_search_logs.php 
  
 **Purpose**
 

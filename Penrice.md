@@ -1,4 +1,4 @@
-### Filename: C:\dev\qurantools\qurantools-main\app\help\number-of-different-verse-endings-rhymes-per-sura.php 
+### File: [app/help\number-of-different-verse-endings-rhymes-per-sura.php ]https://github.com/andygbannister/qurantools/tree/main/app/help/number-of-different-verse-endings-rhymes-per-sura.php 
  
 **Help: Number of Different Verse Endings (Rhymes) per Sura Chart**
 

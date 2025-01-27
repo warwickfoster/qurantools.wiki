@@ -1,4 +1,4 @@
-### Filename: C:\dev\qurantools\qurantools-main\app\verse_browser.php 
+### File: [app/verse_browser.php ]https://github.com/andygbannister/qurantools/tree/main/app/verse_browser.php 
  
 **Purpose**
 

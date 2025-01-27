@@ -1,4 +1,4 @@
-### Filename: C:\dev\qurantools\qurantools-main\app\help\grammatical-features-by-sura-chart.php 
+### File: [app/help\grammatical-features-by-sura-chart.php ]https://github.com/andygbannister/qurantools/tree/main/app/help/grammatical-features-by-sura-chart.php 
  
 **Grammatical Features by Sura Chart**
 

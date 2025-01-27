@@ -1,4 +1,4 @@
-### Filename: C:\dev\qurantools\qurantools-main\app\charts\chart_intertextual_connections.php 
+### File: [app/charts\chart_intertextual_connections.php ]https://github.com/andygbannister/qurantools/tree/main/app/charts/chart_intertextual_connections.php 
  
 **Purpose**
 

@@ -1,4 +1,4 @@
-### Filename: C:\dev\qurantools\qurantools-main\app\help\word-lists-roots.php 
+### File: [app/help\word-lists-roots.php ]https://github.com/andygbannister/qurantools/tree/main/app/help/word-lists-roots.php 
  
 **Title** List of Qur'anic Roots
 

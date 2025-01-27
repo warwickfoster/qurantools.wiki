@@ -1,4 +1,4 @@
-### Filename: C:\dev\qurantools\qurantools-main\app\help\formulaic-commonalities-between-suras.php 
+### File: [app/help\formulaic-commonalities-between-suras.php ]https://github.com/andygbannister/qurantools/tree/main/app/help/formulaic-commonalities-between-suras.php 
  
 **Help: Formulaic Commonalities Between Suras**
 

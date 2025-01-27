@@ -1,4 +1,4 @@
-### Filename: C:\dev\qurantools\qurantools-main\app\library\verse_simplifier.php 
+### File: [app/library/verse_simplifier.php ]https://github.com/andygbannister/qurantools/tree/main/app/library/verse_simplifier.php 
  
 **Purpose**
 

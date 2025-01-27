@@ -1,4 +1,4 @@
-### Filename: C:\dev\qurantools\qurantools-main\app\help\the-easy-search-tool.php 
+### File: [app/help\the-easy-search-tool.php ]https://github.com/andygbannister/qurantools/tree/main/app/help/the-easy-search-tool.php 
  
 **Easy Search Tool Help**
 

@@ -1,4 +1,4 @@
-### Filename: C:\dev\qurantools\qurantools-main\app\counts\count_all_lemmata.php 
+### File: [app/counts\count_all_lemmata.php ]https://github.com/andygbannister/qurantools/tree/main/app/counts/count_all_lemmata.php 
  
 **Purpose**
 

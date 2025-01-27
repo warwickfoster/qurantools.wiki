@@ -1,4 +1,4 @@
-### Filename: C:\dev\qurantools\qurantools-main\app\help\sura-rhyme-analysis.php 
+### File: [app/help\sura-rhyme-analysis.php ]https://github.com/andygbannister/qurantools/tree/main/app/help/sura-rhyme-analysis.php 
  
 **Sura Rhyme Analysis Tool**
 

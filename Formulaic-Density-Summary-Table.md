@@ -1,4 +1,4 @@
-### Filename: C:\dev\qurantools\qurantools-main\app\dictionary\jeffery.php 
+### File: [app/dictionary\jeffery.php ]https://github.com/andygbannister/qurantools/tree/main/app/dictionary/jeffery.php 
  
 **Purpose**
 

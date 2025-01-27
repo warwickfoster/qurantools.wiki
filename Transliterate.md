@@ -1,4 +1,4 @@
-### Filename: C:\dev\qurantools\qurantools-main\app\library\hash.php 
+### File: [app/library/hash.php ]https://github.com/andygbannister/qurantools/tree/main/app/library/hash.php 
  
 **Purpose**
 

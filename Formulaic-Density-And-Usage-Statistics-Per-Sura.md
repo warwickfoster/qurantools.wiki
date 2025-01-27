@@ -1,4 +1,4 @@
-### Filename: C:\dev\qurantools\qurantools-main\app\formulae\edit_formula_full_gloss.php 
+### File: [app/formulae\edit_formula_full_gloss.php ]https://github.com/andygbannister/qurantools/tree/main/app/formulae/edit_formula_full_gloss.php 
  
 **Purpose**
 

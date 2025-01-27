@@ -1,4 +1,4 @@
-### Filename: C:\dev\qurantools\qurantools-main\app\help\the-dictionary-tool.php 
+### File: [app/help\the-dictionary-tool.php ]https://github.com/andygbannister/qurantools/tree/main/app/help/the-dictionary-tool.php 
  
 This is a comprehensive guide to the Dictionary Tool within Qur'an Tools. It provides a clear and detailed explanation of how to use the tool, highlighting its key features and functionalities.
 

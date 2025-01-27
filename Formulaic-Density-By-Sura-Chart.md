@@ -1,4 +1,4 @@
-### Filename: C:\dev\qurantools\qurantools-main\app\formulae\export_full_gloss_list.php 
+### File: [app/formulae\export_full_gloss_list.php ]https://github.com/andygbannister/qurantools/tree/main/app/formulae/export_full_gloss_list.php 
  
 **Purpose**
 

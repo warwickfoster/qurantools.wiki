@@ -1,4 +1,4 @@
-### Filename: C:\dev\qurantools\qurantools-main\app\ajax\ajax_quick_tips.php 
+### File: [app/ajax\ajax_quick_tips.php ]https://github.com/andygbannister/qurantools/tree/main/app/ajax/ajax_quick_tips.php 
  
 **Purpose**
 

@@ -1,4 +1,4 @@
-### Filename: C:\dev\qurantools\qurantools-main\app\ajax\ajax_clear_flash.php 
+### File: [app/ajax\ajax_clear_flash.php ]https://github.com/andygbannister/qurantools/tree/main/app/ajax/ajax_clear_flash.php 
  
 **Purpose**
 
@@ -6,7 +6,7 @@ I understand that you require assistance with clearing the user's flash data in 
 
 **1. Identify the PHP File**
 
-The code snippet you provided indicates that the flash data clearing logic is located in the `start_of_turn.php` file within the `QT\Flash` namespace.
+The code snippet you provided indicates that the flash data clearing logic is located in the `start_of_turn.php` file within the `QT/Flash` namespace.
 
 **2. Clear Flash Data**
 
